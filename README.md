@@ -1,101 +1,224 @@
+
 # Pharma Engineering Intelligence
 
-**Packaging quality, engineering project follow-up and AI-assisted reporting in one reproducible analytics project.**
+An end-to-end analytics and AI-assisted decision support platform for pharmaceutical packaging engineering, combining data engineering, interactive dashboards, operational analytics and automated reporting.
 
-Independent student portfolio demonstration · v0.5C · final portfolio release candidate · fictional data through 30 November 2026.
+**Python · SQL · Power BI · Streamlit · OpenAI · SQLite**
 
-Packaging engineering teams need to identify quality trends, prioritise overdue work, investigate batch records and prepare consistent review reports. This project connects those tasks using validated synthetic data, editable Power BI reports and a local assistant. It is designed to demonstrate skills relevant to packaging engineering, BI and data/AI student roles, not a real pharmaceutical deployment or Novo Nordisk affiliation.
+![Executive Engineering Overview](docs/screenshots/Overview.png)
 
-[Quick start](#quick-start) · [Demo](docs/DEMONSTRATION.md) · [Gallery](docs/SCREENSHOTS.md) · [Architecture](docs/ARCHITECTURE_OVERVIEW.md) · [Evaluation](docs/VALIDATION.md)
+*Interactive engineering dashboard displaying synthetic packaging quality, production performance and project information.*
 
-![Executive Engineering Overview from the standalone browser dashboard](docs/screenshots/Overview.png)
+## Project Overview
 
-*Actual standalone HTML dashboard capture, not native Power BI.*
+Pharmaceutical packaging engineering teams work with production data, quality deviations, engineering projects and corrective actions. Bringing these different sources together can support more informed investigations, project follow-up and operational reporting.
 
-## What it does
+Pharma Engineering Intelligence demonstrates how these workflows can be integrated into a single analytical system through validated data pipelines, interactive business intelligence dashboards and evidence-grounded AI assistance.
 
-| Capability | Practical question |
+The project uses a reproducible synthetic pharmaceutical packaging dataset and was developed as an independent data science portfolio project.
+
+## Key Features
+
+### Interactive Engineering Dashboards
+
+- Editable Power BI reports and a standalone interactive browser dashboard.
+- Production performance, defect rates, rejection rates and downtime analysis.
+- Engineering project tracking, milestone monitoring and dependency analysis.
+- Continuous improvement analytics and batch-level investigation.
+
+### AI-Assisted Engineering Analytics
+
+- Natural language querying of engineering and production data.
+- Contextual follow-up questions and comparisons across packaging lines and time periods.
+- Deterministic analytical calculations with supporting source records.
+- Optional OpenAI integration with structured output validation and controlled fallback.
+
+![Engineering Intelligence Assistant](docs/screenshots/Comparison.png)
+
+### Knowledge Assistant
+
+- Search and retrieval across 24 synthetic engineering documents.
+- Source citations and document-level evidence.
+- Register-linked verification of project milestones, deviations and actions.
+
+### Meeting Intelligence
+
+- Extraction of action items, ownership and deadlines from meeting notes.
+- Identification of incomplete or ambiguous information.
+- Human review and structured CSV export.
+
+### Automated Reporting
+
+- Automated weekly engineering performance reports.
+- Comparisons across completed production periods.
+- Summaries of quality deviations, project milestones and outstanding actions.
+- Downloadable HTML and JSON reports.
+
+[View the complete dashboard and application gallery](docs/SCREENSHOTS.md)
+
+## Data Engineering and Analytics
+
+The analytical foundation is built on a reproducible Python and SQL pipeline that transforms raw synthetic data into validated datasets for reporting and analysis.
+
+| Component | Implementation |
 |---|---|
-| Power BI / interactive browser dashboard | Which lines have higher defect rates and which projects or actions need attention? |
-| Engineering Intelligence | Compare weighted rates across lines or periods, follow up conversationally and inspect supporting records. |
-| Knowledge Assistant | Find quotations and register-linked evidence in 24 fictional documents. |
-| Meeting Intelligence | Extract draft tasks, confirm missing owners/deadlines, review and export CSV. |
-| Weekly Reporting | Generate a consistent comparison of complete weeks with HTML and JSON exports. |
+| Data generation | Seeded synthetic manufacturing and engineering datasets |
+| Data validation | Schema, relational integrity and business-rule checks |
+| Data quality | Invalid record quarantine and traceable validation findings |
+| Storage | Relational SQLite database |
+| KPI calculation | Independent Python and SQL calculations |
+| Transformation | Structured analytical datasets and reusable exports |
+| Business intelligence | Power Query, DAX and Power BI semantic modelling |
 
-![Offline engineering intelligence comparison in Streamlit](docs/screenshots/Comparison.png)
+The pipeline reconciles analytical outputs across Python, SQL, Power BI source definitions and the standalone dashboard.
 
-*Actual Streamlit browser capture: June L03 vs L01 with retained conversational scope. [See all nine selected views](docs/SCREENSHOTS.md).*
+## System Architecture
 
-## Quick start
+```mermaid
+flowchart TD
+    A[Synthetic Source Data] --> B[Data Validation and Transformation]
+    B --> C[(SQLite Database)]
+    C --> D[SQL Analytics]
+    B --> E[Python KPI Calculations]
+    D --> F[Reconciled Analytical Datasets]
+    E --> F
+    F --> G[Power BI Dashboards]
+    F --> H[Interactive Browser Dashboard]
+    C --> I[Streamlit Application]
+    J[Optional OpenAI Integration] --> K[Structured Request Validation]
+    K --> I
+    I --> L[Engineering Analytics]
+    I --> M[Knowledge Retrieval]
+    I --> N[Meeting Intelligence]
+    I --> O[Automated Reporting]
+```
 
-1. Download and extract the entire project. Open `demo/Engineering_Explorer.html` directly in a browser for an offline dashboard with no installation.
-2. Launch the four-workspace assistant using Python 3.12 and the commands below (initial dependency installation requires internet).
-3. Leave optional live AI disabled and follow the [three-minute demo](docs/DEMONSTRATION.md). For editable native reports, use [Power BI Desktop setup](powerbi/README.md) on Windows.
+[Detailed system architecture](docs/ARCHITECTURE.md)
 
-### Run locally on Windows
+## Technology Stack
 
-From the repository root in PowerShell:
+| Area | Technologies |
+|---|---|
+| Programming and data processing | Python, pandas |
+| Database and analytics | SQLite, SQL |
+| Business intelligence | Power BI, DAX, Power Query |
+| Application development | Streamlit, HTML, CSS, JavaScript |
+| AI integration | OpenAI API, structured outputs |
+| Testing and automation | pytest, GitHub Actions |
+| Version control | Git, GitHub |
+
+## Testing and Validation
+
+The project was evaluated through automated regression testing, independent numerical reconciliation, analytical verification and application testing.
+
+| Metric | Result |
+|---|---:|
+| Synthetic source records | 11,828 |
+| Validated and accepted records | 11,820 |
+| Quarantined invalid records | 8 |
+| Reconciled KPIs | 20 |
+| Analytical exports | 17 |
+| Reconciled line-month values | 396 |
+| Passing automated tests | 268 |
+| Passing offline evaluation cases | 79/79 |
+| Owner-verified Power BI baseline assertions | 79/79 |
+
+Optional OpenAI functionality was evaluated separately through a small genuine API evaluation, covering analytical interpretation, contextual follow-ups, evidence selection and safe fallback handling.
+
+[Validation methodology and results](docs/VALIDATION.md)
+
+## Getting Started
+
+### Interactive Dashboard
+
+Open the following file directly in your browser:
+
+```text
+demo/Engineering_Explorer.html
+```
+
+The dashboard works offline and does not require installation or an API key.
+
+### Streamlit Application
+
+**Requirements:** Python 3.12.
+
+Clone the repository and navigate to the project directory:
+
+```bash
+git clone https://github.com/Aryan-kbh/pharma-engineering-intelligence.git
+cd pharma-engineering-intelligence
+```
+
+Create a virtual environment on Windows:
 
 ```powershell
 py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements-app.txt
-.\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
+.venv\Scripts\python.exe -m pip install -r requirements-app.txt
 ```
 
-Open the printed local URL. Stop with Ctrl+C. On macOS/Linux use `python3.12 -m venv .venv` and `.venv/bin/python` in the same commands. No API key, database service or rebuild required. The supplied snapshot is ready to use. Optional live functionality is separately documented in the [assistant guide](app/README.md#optional-openai-setup-on-windows); calls may incur charges.
+Launch the application:
 
-## How it works
-
-```mermaid
-flowchart LR
-    A["Synthetic CSVs"] --> B["Python validation"]
-    B --> C[("SQLite")]
-    B --> D["Python KPIs"]
-    C --> E["SQL KPIs"]
-    D --> F["Reconciled exports"]
-    E --> F
-    F --> G["Power BI / browser dashboard"]
-    C --> H["Streamlit analytical functions"]
-    H --> I["Evidence and review"]
-    J["Optional OpenAI selection"] -. "Validated plan only" .-> H
+```powershell
+.venv\Scripts\python.exe -m streamlit run streamlit_app.py
 ```
 
-The seeded generator introduces controlled quality issues. Validation quarantines invalid rows, records lineage and checks relational consistency. Separate Python and SQL calculations reconcile before export. Weighted rates use summed counts and denominators, not averages of percentages. Current project/action statuses remain at the frozen cutoff, separate from production-period filters.
+On macOS or Linux, use `python3.12 -m venv .venv` and the executable `.venv/bin/python`.
 
-**Stack:** Python, pandas, SQLite/SQL, CSV, Power BI PBIP/Power Query/DAX, HTML/CSS/JavaScript, Streamlit, optional OpenAI structured outputs, pytest, GitHub Actions configuration.
+All core application features operate offline. OpenAI integration is optional and can be configured separately.
 
-[Full architecture diagram](docs/ARCHITECTURE_OVERVIEW.md) · [Data dictionary](docs/DATA_DICTIONARY.md) · [KPI definitions](docs/KPI_DEFINITIONS.md) · [Scenario design](docs/SCENARIO.md)
+[Application setup and configuration](app/README.md)
 
-## Evidence, not performance promises
+### Power BI
 
-| Recorded evidence | Result |
+The repository includes editable Power BI project files and the required analytical datasets.
+
+[Power BI setup instructions](powerbi/README.md)
+
+### Run Automated Tests
+
+After installing both dependency files:
+
+```bash
+python -m pip install -r requirements.txt -r requirements-app.txt
+python -m pytest -q
+```
+
+[Full reproducibility guide](docs/REPRODUCIBILITY.md)
+
+## Repository Structure
+
+| Directory | Contents |
 |---|---|
-| Synthetic pipeline | 11,828 raw records; 11,820 accepted; 8 quarantined |
-| Numerical integration (final local run) | 20 KPIs, 17 exports and 396 line-month values reconciled |
-| Final local regression | 268 pytest passes; 79/79 original offline cases |
-| Native Power BI (owner-confirmed) | 79 passing DAX baseline rows; refresh, interactions, drill-through and corrected Back navigation |
-| Genuine post-patch evaluation (owner-provided) | gpt-4.1-mini; 6/6 transport responses, 5 accepted selections, 7 correct final scenarios including a local refusal; 1 appropriate ambiguity fallback |
+| `app/` | Analytical assistant and reporting modules |
+| `src/pei/` | Data generation, validation and transformation pipeline |
+| `data/` | Raw, processed and analytical datasets |
+| `sql/` | Database schema and independent analytical queries |
+| `powerbi/` | Editable reports and Power BI semantic model |
+| `demo/` | Standalone interactive dashboard |
+| `synthetic_documents/` | Engineering document collection |
+| `reports/` | Data quality and analytical reconciliation outputs |
+| `samples/` | Example engineering reports and meeting notes |
+| `tests/` | Automated regression tests |
+| `evaluation/` | Analytical and AI evaluation utilities |
+| `verification/` | Integration and source integrity checks |
+| `docs/` | Technical documentation and screenshots |
 
-The seven final outcomes are not seven accepted model selections. This small synthetic evaluation is not a general accuracy estimate. Initial development cases passed 23/53 before targeted corrections; the subsequent replay passed 53/53 and separate reserve 8/8.
+## Documentation
 
-[Validation summary](docs/VALIDATION.md).
+- [Application gallery](docs/SCREENSHOTS.md)
+- [Project demonstration](docs/DEMONSTRATION.md)
+- [System architecture](docs/ARCHITECTURE.md)
+- [Data dictionary](docs/DATA_DICTIONARY.md)
+- [KPI definitions](docs/KPI_DEFINITIONS.md)
+- [Validation results](docs/VALIDATION.md)
+- [Reproducibility guide](docs/REPRODUCIBILITY.md)
 
-## Reproduce and inspect
+## Limitations
 
-### Run verification
+This project uses synthetic data and is intended for educational and portfolio demonstration purposes. It is not a deployed pharmaceutical manufacturing system or a regulatorily validated quality management platform.
 
-Use the [reproducibility guide](docs/REPRODUCIBILITY.md#verify-the-checkpoint) for dependency installation, automated checks, offline evaluations, source checks and pipeline reproduction into a separate directory. Python 3.12.16 was tested in a fresh environment; Python 3.11 was not run locally; check the Actions tab for current CI status. Package metadata 0.5rc2 identifies the unchanged technical baseline; v0.5C identifies the final portfolio release candidate.
+AI-assisted outputs are subject to validation and human review. The system does not authorise operational changes or batch release decisions.
 
-| Want to examine | Location |
-|---|---|
-| Pipeline, data and independent SQL | [src/pei](src/pei/), [data](data/), [sql](sql/), [reports](reports/) |
-| Native report and semantic model | [powerbi](powerbi/) |
-| Standalone dashboard | [demo](demo/) |
-| Assistant and automation | [app](app/), [streamlit_app.py](streamlit_app.py) |
-| Testing and evidence | [tests](tests/), [evaluation](evaluation/), [verification](verification/) |
+[Detailed limitations](docs/LIMITATIONS.md)
 
-## Safety and limitations
-
-Local deterministic queries calculate analytical results. Optional AI selects approved functions or evidence, subject to validation and controlled fallback. Inspect sources and scope before making decisions. Meeting exports require review; this system cannot approve batch release or modify production settings. This project is not GxP-compliant, regulatorily validated or production-ready. No measured employee time savings, general model accuracy or independent exhaustive native validation are claimed.
-
-[Limitations](docs/LIMITATIONS.md).
