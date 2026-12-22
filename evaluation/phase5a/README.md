@@ -1,6 +1,6 @@
 # Phase 5A evaluation guide
 
-The frozen synthetic snapshot closes on 30 November 2026. All evaluation files are local. Open [the standalone report](../../Phase_5A_Evaluation.html) to inspect individual questions, original answers, failures, expectations and replays.
+The frozen synthetic snapshot closes on 30 November 2026. All evaluation files are local. The local runners reproduce the scored cases.
 
 ## Reproduce the offline release on Windows
 
@@ -43,21 +43,11 @@ There is no subjective score. A pass cannot certify every sentence or all possib
 
 ### Evidence files
 
-| `results/` file | Provenance |
-|---|---|
-| `baseline.json` | Original checkpoint digest, pre-change pytest output, Phase 4 counts and integration results |
-| `main_first.json` | v0.4B first pass, 23/53. Reproduced by extracting the prior archive and copying only the frozen evaluation package into it |
-| `main_replay.json` | v0.5A development replay, 53/53. Includes the original failures used for development |
-| `reserve_first.json` | First run after main implementation, 8/8. No reserve-driven fixes. Rechecked unchanged after additional hardening |
-| `provider_live.json` | No genuine provider run. Null values denote unobserved metrics |
-| `provider_simulated.json` | Local injected transport, ten simulated attempts and one local refusal. No real tokens or provider latency |
-| `verification.json` | Final pytest and integration run, preservation checks and archived baseline replay |
-
-To reconstruct the first pass, verify the v0.4B archive digest against `baseline.json`. Extract it separately and copy `evaluation/phase5a` into that copy without changing `app/` or `streamlit_app.py`. In that older project root run `python -m evaluation.phase5a.run main --out baseline_check.json`. Exit code 1 is expected for that revision. Compare the JSON with `main_first.json`. Do not edit the historical runs.
+Historical development reports are kept in the original private archive; current checks can be reproduced with the commands above. See [validation](../../docs/VALIDATION.md).
 
 ## Optional genuine OpenAI verification on Windows
 
-The following procedure is **not part of the automatic suite**. Phase 5C.1 genuine runs are in [owner evidence](../phase5c1/OWNER_ACCEPTANCE.md). No paid requests were made during Phase 5C.2. Use only a private key with explicit permission for billable synthetic testing. Set a project budget independently. The six-request cap is local to this run. Do not enter credentials into chat, question fields, notes, command arguments, configuration files or logs.
+The following procedure is **not part of the automatic suite**. The [validation summary](../../docs/VALIDATION.md) describes the small genuine evaluation. No paid requests were made during Phase 5C.2. Use only a private key with explicit permission for billable synthetic testing. Set a project budget independently. The six-request cap is local to this run. Do not enter credentials into chat, question fields, notes, command arguments, configuration files or logs.
 
 In a private PowerShell window at the extracted project root, after the install step above, run the following. Input is masked. The process receives the key briefly as an environment variable. The script removes it on exit. Use a new window without an existing key and close it afterwards.
 

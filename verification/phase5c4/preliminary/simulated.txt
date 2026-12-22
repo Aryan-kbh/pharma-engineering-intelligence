@@ -1,3 +1,0 @@
-python -m evaluation.phase5a.provider --out verification/phase5c4/provider_simulated.json
-simulated real requests 0 transport responses 9
-EXIT=0

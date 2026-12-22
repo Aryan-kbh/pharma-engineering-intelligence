@@ -11,7 +11,7 @@ python -m evaluation.phase4b.integration --out build/check/integration.json
 python -m evaluation.phase4b.workflow --out build/check/benchmark.json
 ```
 
-The result files under `results/` are the captured runs. The runner exits nonzero when a case fails and preserves the results if an output path is supplied. The shipped question hashes are checked after normalising CRLF. To reproduce the original diagnostic run, extract a separate copy of the exact v0.4A archive identified in `results/suite.json` and copy only this evaluation subdirectory into its `evaluation` folder. Run the diagnostic command there. The expected initial exit status is 1. The archived v0.4A run was independently replayed this way with identical case records.
+The retained result files are frozen regression fixtures. Original development logs are held separately. The runner exits nonzero when a case fails.
 
 ## Scoring and provenance
 
@@ -26,13 +26,8 @@ The two datasets were written specifically for this release. Questions were scre
 
 | Artifact | Meaning |
 |---|---|
-| `diagnostic_v04A.json` | Original checkpoint, no diagnostic feedback |
-| `diagnostic_v04B.json` | Diagnostic regression after fixes. Identical after the final reserve fix |
-| `reserve_v04B.json` | First execution of the untouched reserve after the diagnostic fixes |
-| `reserve_retest.json` | Regression after correcting R01 |
-| `suite.json` | Original archive digest, local pytest and legacy evaluation evidence |
-| `integration.json` | Temporary ETL replay, source comparisons and dashboard results |
-| `benchmark.json` | Host details, inclusive quartiles, individual wall times and execution order |
+| `diagnostic_v04B.json` | Diagnostic regression fixture |
+| `reserve_retest.json` | Reserve regression fixture |
 
 ## Weekly worksheet protocol
 

@@ -1,3 +1,0 @@
-python -m evaluation.phase5a.run reserve
-reserve 8 / 8
-EXIT=0

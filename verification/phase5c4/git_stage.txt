@@ -1,1 +1,0 @@
-PASS local disposable git init and staging dry run (core.autocrlf=true): 442 staged paths, all intended files included; 80 frozen / genuine files matched index bytes. No commit, remote or push.

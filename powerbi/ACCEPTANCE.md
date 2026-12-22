@@ -51,7 +51,7 @@ Inspect the four added charts, labels, legends, tooltips, scrollbars, status tab
 
 ## 4. Save, reopen and record
 
-Clear filters and return to Overview. Save the configured working copy with Ctrl+S. Close Desktop, reopen its PEI.pbip, refresh and repeat the baseline query, combined June slice and batch return. Save evidence privately. Avoid sharing local paths, caches or credentials. If a change breaks the report, preserve the failed copy and re-extract the original archive. The earlier report backup remains in the private v0.5B input archive. The public-ready tree uses a [source invariant reference](../verification/phase5b/source_reference.json) instead. For v0.5C2, only repeat the Back button drill-through test as described in [NEXT_STAGE](../NEXT_STAGE.md).
+Clear filters and return to Overview. Save the configured working copy with Ctrl+S. Close Desktop, reopen its PEI.pbip, refresh and repeat the baseline query, combined June slice and batch return. Save evidence privately. Avoid sharing local paths, caches or credentials. If a change breaks the report, preserve the failed copy and re-extract the original archive. The earlier report backup remains in the private v0.5B input archive. The public-ready tree uses a [source invariant reference](../verification/phase5b/source_reference.json) instead. The corrected Back button was owner-confirmed; repeat the drill-through check when validating a new copy.
 
 | Owner record | Observed, evidence path and pass / fail / pending |
 |---|---|

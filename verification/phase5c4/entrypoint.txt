@@ -1,3 +1,0 @@
-Fresh editable install (pip install -e . --no-deps): PASS
-pei --help: PASS (run/generate/process, config/output flags)
-Temporary egg-info removed from release tree.

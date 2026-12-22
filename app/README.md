@@ -6,7 +6,7 @@ Use the [local launch instructions](../README.md#run-locally-on-windows) from th
 
 Use an explicit series cue such as “Show the monthly L01 rejection rate from August through November”. For two endpoints ask “Compare the L01 rejection rate in August vs November”. Check the dates and line after any follow-up. Unavailable months and incomplete coverage need clarification.
 
-Try “When are A00131 and the related handover due?” Compare the action and milestone IDs under sources. Some two-part questions are resolved separately offline. Rephrase an unresolved part as a single request. A named line and category make the scope of corrective work clearer. See the [demonstration](../DEMONSTRATION.md).
+Try “When are A00131 and the related handover due?” Compare the action and milestone IDs under sources. Some two-part questions are resolved separately offline. Rephrase an unresolved part as a single request. A named line and category make the scope of corrective work clearer. See the [demonstration](../docs/DEMONSTRATION.md).
 
 ## Phase 5A reliability checks
 
@@ -82,11 +82,11 @@ Meeting uploads, pasted notes, complete prior message history, report files and 
 3. For an accepted answer, request a review brief once. Check that the figures and IDs match the records. An invalid draft should display a failure message without replacing the evidence.
 4. Ask a supported follow-up or request document selection. Verify the count stops at three. Reset chat and confirm the count is retained. Turn the feature off or remove the key to resume offline use.
 
-For simulated tests without API charges, install both requirement files and run `python -m pytest -q tests/test_conversation.py` with the project interpreter. See [test results](../TEST_RESULTS.md) for what was actually executed.
+For simulated tests without API charges, install both requirement files and run `python -m pytest -q tests/test_conversation.py` with the project interpreter. See [test results](../docs/VALIDATION.md) for what was actually executed.
 
 ### Phase 4B live evaluation protocol
 
-Historical Phase 4B status: no authorised key in the execution environment and no provider calls. Historical Phase 5C.1 genuine outcomes are recorded in the [owner acceptance notes](../evaluation/phase5c1/OWNER_ACCEPTANCE.md); final owner post-patch results are summarised in [validation status](../docs/portfolio/VALIDATION_STATUS.md). If running a later check, use the private PowerShell setup above with a three-request limit. Keep the observations in a new local file under `build/`, separate from the offline results. Do not copy secrets, full prompts containing personal data or HTTP headers into the record.
+Historical Phase 4B status: no authorised key in the execution environment and no provider calls. Genuine post-correction results are summarised in [validation status](../docs/VALIDATION.md). If running a later check, use the private PowerShell setup above with a three-request limit. Keep the observations in a new local file under `build/`, separate from the offline results. Do not copy secrets, full prompts containing personal data or HTTP headers into the record.
 
 | Call | Approved synthetic exercise | Check independently |
 |---|---|---|

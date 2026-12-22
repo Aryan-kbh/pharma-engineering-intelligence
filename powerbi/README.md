@@ -1,6 +1,6 @@
 # Power BI Desktop project
 
-The project owner reported Phase 5C.1 native refresh, 79 passing baseline DAX result rows and interaction checks; subsequently confirmed corrected Back navigation using Ctrl+click with originating filters retained. Exhaustive unrounded native totals and slice reconciliation are not established. Phase 4B and later technical checks verified analytical exports and project structure. The project includes four visible pages, a hidden batch drill-through destination, a local import model, native visuals and an embedded colour theme. There is no PBIX, cached data model or native Power BI screenshot in this checkpoint. The [gallery](../docs/portfolio/SCREENSHOTS.md) shows separate browser and Streamlit applications.
+The project owner reported Phase 5C.1 native refresh, 79 passing baseline DAX result rows and interaction checks; subsequently confirmed corrected Back navigation using Ctrl+click with originating filters retained. Exhaustive unrounded native totals and slice reconciliation are not established. Phase 4B and later technical checks verified analytical exports and project structure. The project includes four visible pages, a hidden batch drill-through destination, a local import model, native visuals and an embedded colour theme. There is no PBIX, cached data model or native Power BI screenshot in this checkpoint. The [gallery](../docs/SCREENSHOTS.md) shows separate browser and Streamlit applications.
 
 ## First open on Windows
 
@@ -44,7 +44,7 @@ The browser demo provides a Gantt-style timeline and a recurrence heatmap. The P
 
 All 16 active paths are single-direction from the unique key. No equipment-to-lines shortcut or bidirectional fact join is present. Power Query promotes UTF-8 headers, normalises empty fields to null, types ISO dates and timestamps separately from identifiers, and looks up display names on unique owner IDs. Dependencies retain one active project edge and expand the prerequisite name and status in Power Query. The non-loaded ActionRows expression feeds two mutually exclusive import queries. The legacy scalar called `outstanding_engineering_actions` counts both types. The display label is **All outstanding actions**.
 
-Calendar is the continuous production spine through the cutoff. RoleDates retains future dates for delivery and follow-up. Both have a Time category and a unique date key. Fifteen inactive relationships support alternate dates. Use RoleDates with the explicit cohort measures in folder 05, which activate a single date role using USERELATIONSHIP. No status trend is inferred from these roles. The deadline rule is strictly earlier than the snapshot. No timer or current system date is used. See [KPI definitions](../KPI_DEFINITIONS.md).
+Calendar is the continuous production spine through the cutoff. RoleDates retains future dates for delivery and follow-up. Both have a Time category and a unique date key. Fifteen inactive relationships support alternate dates. Use RoleDates with the explicit cohort measures in folder 05, which activate a single date role using USERELATIONSHIP. No status trend is inferred from these roles. The deadline rule is strictly earlier than the snapshot. No timer or current system date is used. See [KPI definitions](../docs/KPI_DEFINITIONS.md).
 
 ## Native acceptance checklist
 
