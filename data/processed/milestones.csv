@@ -1,0 +1,73 @@
+milestone_id,project_id,milestone_name,due_date,completion_date,status
+M0011,PR001,Scope agreed,2026-10-31,2026-11-17,Completed
+M0012,PR001,Review checkpoint,2026-12-02,2026-11-27,Completed
+M0013,PR001,Handover,2027-01-04,,Open
+M0021,PR002,Scope agreed,2026-08-31,2026-08-30,Completed
+M0022,PR002,Review checkpoint,2026-09-18,,Open
+M0023,PR002,Handover,2026-10-05,2026-10-22,Completed
+M0031,PR003,Scope agreed,2026-12-23,,Open
+M0032,PR003,Review checkpoint,2027-01-12,,Open
+M0033,PR003,Handover,2027-02-02,,Open
+M0041,PR004,Scope agreed,2026-07-01,2026-06-30,Completed
+M0042,PR004,Review checkpoint,2026-07-20,2026-08-10,Completed
+M0043,PR004,Handover,2026-08-07,2026-08-23,Completed
+M0051,PR005,Scope agreed,2026-05-26,2026-06-05,Completed
+M0052,PR005,Review checkpoint,2026-06-16,2026-06-10,Completed
+M0053,PR005,Handover,2026-07-06,2026-07-07,Completed
+M0061,PR006,Scope agreed,2026-12-10,,Open
+M0062,PR006,Review checkpoint,2026-12-30,,Open
+M0063,PR006,Handover,2027-01-18,,Open
+M0071,PR007,Scope agreed,2026-10-17,2026-10-15,Completed
+M0072,PR007,Review checkpoint,2026-11-15,,Open
+M0073,PR007,Handover,2026-12-15,,Open
+M0081,PR008,Scope agreed,2026-08-11,2026-08-21,Completed
+M0082,PR008,Review checkpoint,2026-09-06,2026-09-03,Completed
+M0083,PR008,Handover,2026-10-03,2026-10-17,Completed
+M0091,PR009,Scope agreed,2026-12-10,,Open
+M0092,PR009,Review checkpoint,2027-01-01,,Open
+M0093,PR009,Handover,2027-01-24,,Open
+M0101,PR010,Scope agreed,2026-09-13,,Open
+M0102,PR010,Review checkpoint,2026-10-21,,Open
+M0103,PR010,Handover,2026-11-28,,Open
+M0111,PR011,Scope agreed,2026-06-04,2026-05-29,Completed
+M0112,PR011,Review checkpoint,2026-06-27,2026-07-08,Completed
+M0113,PR011,Handover,2026-07-21,2026-07-23,Completed
+M0121,PR012,Scope agreed,2026-12-21,,Open
+M0122,PR012,Review checkpoint,2027-01-28,,Open
+M0123,PR012,Handover,2027-03-06,,Open
+M0131,PR013,Scope agreed,2026-06-02,2026-06-08,Completed
+M0132,PR013,Review checkpoint,2026-06-27,2026-07-09,Completed
+M0133,PR013,Handover,2026-07-22,2026-07-11,Completed
+M0141,PR014,Scope agreed,2026-02-21,2026-02-22,Completed
+M0142,PR014,Review checkpoint,2026-03-21,2026-03-22,Completed
+M0143,PR014,Handover,2026-04-17,2026-04-14,Completed
+M0151,PR015,Scope agreed,2026-09-08,,Open
+M0152,PR015,Review checkpoint,2026-10-07,2026-10-07,Completed
+M0153,PR015,Handover,2026-11-05,,Open
+M0161,PR016,Scope agreed,2026-07-06,2026-07-27,Completed
+M0162,PR016,Review checkpoint,2026-07-30,2026-07-28,Completed
+M0163,PR016,Handover,2026-08-24,2026-09-09,Completed
+M0171,PR017,Scope agreed,2026-07-21,2026-08-03,Completed
+M0172,PR017,Review checkpoint,2026-08-26,2026-08-30,Completed
+M0173,PR017,Handover,2026-10-02,2026-10-02,Completed
+M0181,PR018,Scope agreed,2026-11-29,,Open
+M0182,PR018,Review checkpoint,2026-12-29,,Open
+M0183,PR018,Handover,2027-01-27,,Open
+M0191,PR019,Scope agreed,2026-02-20,2026-02-19,Completed
+M0192,PR019,Review checkpoint,2026-03-22,2026-04-08,Completed
+M0193,PR019,Handover,2026-04-21,2026-05-03,Completed
+M0201,PR020,Scope agreed,2026-11-13,2026-11-13,Completed
+M0202,PR020,Review checkpoint,2026-12-13,,Open
+M0203,PR020,Handover,2027-01-13,,Open
+M0211,PR021,Scope agreed,2026-09-23,,Open
+M0212,PR021,Review checkpoint,2026-10-17,,Open
+M0213,PR021,Handover,2026-11-09,2026-11-24,Completed
+M0221,PR022,Scope agreed,2026-07-07,2026-07-14,Completed
+M0222,PR022,Review checkpoint,2026-08-05,2026-08-30,Completed
+M0223,PR022,Handover,2026-09-04,2026-09-18,Completed
+M0231,PR023,Scope agreed,2026-10-23,2026-11-02,Completed
+M0232,PR023,Review checkpoint,2026-11-25,,Open
+M0233,PR023,Handover,2026-12-29,,Open
+M0241,PR024,Scope agreed,2026-09-04,2026-09-02,Completed
+M0242,PR024,Review checkpoint,2026-10-12,2026-10-06,Completed
+M0243,PR024,Handover,2026-11-19,2026-11-16,Completed

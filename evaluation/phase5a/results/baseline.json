@@ -1,0 +1,52 @@
+{
+  "checkpoint_sha256": "0d6dfe0658a6903633857c4697224709725b89e7ce6f5f7b80d19b3e4cc8ac96",
+  "diagnostic_v04A": [
+    34,
+    44
+  ],
+  "diagnostic_v04B": [
+    44,
+    44
+  ],
+  "reserve_v04B": [
+    9,
+    10
+  ],
+  "reserve_retest": [
+    10,
+    10
+  ],
+  "pytest": "........................................................................ [ 32%]\n........................................................................ [ 65%]\n........................................................................ [ 97%]\n.....                                                                    [100%]\n221 passed in 9.04s\n",
+  "integration": {
+    "python": "3.12.16",
+    "node": "v24.24.0",
+    "etl": "INFO Accepted 11820 records, quarantined 8, reconciled 20 KPIs, created 24 documents",
+    "data/exports_reproduced": 17,
+    "data/processed_reproduced": 12,
+    "reports_reproduced": 6,
+    "synthetic_documents_reproduced": 25,
+    "detail_rows": {
+      "actions": 145,
+      "batches": 1904,
+      "defect_categories": 5,
+      "defects": 9519,
+      "dependencies": 4,
+      "deviations": 125,
+      "equipment": 8,
+      "lines": 4,
+      "milestones": 72,
+      "owners": 7,
+      "products": 3,
+      "projects": 24
+    },
+    "calendar_rows": 430,
+    "export_files": 17,
+    "project_trace": "PR007 / A00131 / DOC-M03",
+    "report": "verified against worksheet, both samples and action register",
+    "browser_and_static": [
+      "PASS 20 KPIs, 44 x 9 monthly line values, 5 categories, 24 project slices, 20 repeat groups and boundary fixtures",
+      "PASS 19 tables, 31 relationships, 52 measures, 89 visual containers and 4 main pages + batch drill-through (static only)"
+    ]
+  },
+  "original_pass": 79
+}

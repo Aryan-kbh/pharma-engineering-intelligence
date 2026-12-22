@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pharma-engineering-intelligence"
+version = "0.5rc2"
+description = "Synthetic pharmaceutical packaging engineering intelligence proof of concept"
+requires-python = ">=3.11,<3.13"
+dependencies = ["pandas==2.2.3"]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.2"]
+app = ["streamlit==1.69.0"]
+
+[project.scripts]
+pei = "pei.pipeline:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

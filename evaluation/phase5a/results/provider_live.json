@@ -1,0 +1,13 @@
+{
+  "mode": "genuine",
+  "status": "not_run",
+  "reason": "No authorised process credential configured in the release environment.",
+  "real_requests": 0,
+  "successes": 0,
+  "failures": 0,
+  "grounding_correct": null,
+  "intent_correct": null,
+  "latency_ms": null,
+  "tokens": null,
+  "estimated_cost": null
+}

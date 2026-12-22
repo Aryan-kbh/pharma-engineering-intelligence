@@ -1,0 +1,33 @@
+python -m evaluation.phase4b.integration
+{
+  "python": "3.12.16",
+  "node": "v24.24.0",
+  "etl": "INFO Accepted 11820 records, quarantined 8, reconciled 20 KPIs, created 24 documents",
+  "data/exports_reproduced": 17,
+  "data/processed_reproduced": 12,
+  "reports_reproduced": 6,
+  "synthetic_documents_reproduced": 25,
+  "detail_rows": {
+    "actions": 145,
+    "batches": 1904,
+    "defect_categories": 5,
+    "defects": 9519,
+    "dependencies": 4,
+    "deviations": 125,
+    "equipment": 8,
+    "lines": 4,
+    "milestones": 72,
+    "owners": 7,
+    "products": 3,
+    "projects": 24
+  },
+  "calendar_rows": 430,
+  "export_files": 17,
+  "project_trace": "PR007 / A00131 / DOC-M03",
+  "report": "verified against worksheet, both samples and action register",
+  "browser_and_static": [
+    "PASS 20 KPIs, 44 x 9 monthly line values, 5 categories, 24 project slices, 20 repeat groups and boundary fixtures",
+    "PASS 19 tables, 31 relationships, 52 measures, 93 visual containers and 4 main pages + batch drill-through (static only)"
+  ]
+}
+EXIT=0

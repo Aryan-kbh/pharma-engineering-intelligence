@@ -1,0 +1,134 @@
+{
+  "mode": "genuine",
+  "model": "gpt-4.1-mini",
+  "real_requests": 6,
+  "simulated_requests": 0,
+  "transport_responses": 6,
+  "transport_failures": 0,
+  "accepted_selections": 2,
+  "estimated_cost": null,
+  "results": [
+    {
+      "scenario": "interpret",
+      "transport": "response",
+      "latency_ms": 2251.9,
+      "input_tokens": 576,
+      "output_tokens": 20,
+      "response_shape": "object",
+      "schema_keys_match": true,
+      "allowed_choices": {
+        "function": "downtime_min",
+        "view": "highest",
+        "grouping": "month",
+        "register": "default"
+      },
+      "selection_diagnostic": "unsupported grouping",
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": false,
+      "fallback": true
+    },
+    {
+      "scenario": "context",
+      "transport": "response",
+      "latency_ms": 1882.02,
+      "input_tokens": 574,
+      "output_tokens": 20,
+      "response_shape": "object",
+      "schema_keys_match": true,
+      "allowed_choices": {
+        "function": "downtime_min",
+        "view": "highest",
+        "grouping": "month",
+        "register": "default"
+      },
+      "selection_diagnostic": "unsupported grouping",
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": false,
+      "fallback": true
+    },
+    {
+      "scenario": "compare",
+      "transport": "response",
+      "latency_ms": 1734.38,
+      "input_tokens": 582,
+      "output_tokens": 20,
+      "response_shape": "object",
+      "schema_keys_match": true,
+      "allowed_choices": {
+        "function": "defect_rate",
+        "view": "default",
+        "grouping": "month",
+        "register": "default"
+      },
+      "selection_diagnostic": "unsupported grouping",
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": false,
+      "fallback": true
+    },
+    {
+      "scenario": "brief",
+      "transport": "response",
+      "latency_ms": 1455.49,
+      "input_tokens": 284,
+      "output_tokens": 11,
+      "response_shape": "object",
+      "schema_keys_match": true,
+      "allowed_choices": {
+        "detail": "detail1",
+        "focus": "production volumes"
+      },
+      "intent_correct": null,
+      "grounding_correct": true,
+      "accepted_selection": true,
+      "fallback": false
+    },
+    {
+      "scenario": "ambiguity",
+      "transport": "response",
+      "latency_ms": 1570.58,
+      "input_tokens": 570,
+      "output_tokens": 19,
+      "response_shape": "object",
+      "schema_keys_match": true,
+      "allowed_choices": {
+        "function": "scorecard",
+        "view": "default",
+        "grouping": "default",
+        "register": "default"
+      },
+      "selection_diagnostic": "ambiguous request",
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": false,
+      "fallback": true
+    },
+    {
+      "scenario": "citation",
+      "transport": "response",
+      "latency_ms": 1493.4,
+      "input_tokens": 169,
+      "output_tokens": 7,
+      "response_shape": "object",
+      "schema_keys_match": true,
+      "allowed_choices": {},
+      "intent_correct": null,
+      "grounding_correct": true,
+      "accepted_selection": true,
+      "fallback": false
+    },
+    {
+      "scenario": "local refusal",
+      "transport": "not called",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": false,
+      "fallback": false
+    }
+  ]
+}

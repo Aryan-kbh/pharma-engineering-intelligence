@@ -1,0 +1,6 @@
+category_id,category_name,defective_units
+C01,Label alignment,38273
+C02,Seal defect,76058
+C03,Print quality,24203
+C04,Carton damage,43579
+C05,Inspection failure,23917

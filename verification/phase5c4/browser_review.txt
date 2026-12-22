@@ -1,0 +1,6 @@
+Knowledge citation DOC-P04/M0103 PASS
+Meeting review gated; CSV downloaded with 3 rows PASS
+Weekly download Engineering_Review_2026-11-30.html matches sample PASS
+Weekly download Engineering_Review_2026-11-30.json matches sample PASS
+No browser page exceptions in this run
+EXIT=0

@@ -1,0 +1,107 @@
+{
+  "metrics": {
+    "produced_units": {
+      "python": 12727929,
+      "sql": 12727929,
+      "match": true
+    },
+    "defective_units": {
+      "python": 206030,
+      "sql": 206030,
+      "match": true
+    },
+    "rejected_units": {
+      "python": 236669,
+      "sql": 236669,
+      "match": true
+    },
+    "packaging_defect_rate": {
+      "python": 0.01618723674527097,
+      "sql": 0.01618723674527097,
+      "match": true
+    },
+    "rejection_rate": {
+      "python": 0.01859446261838827,
+      "sql": 0.01859446261838827,
+      "match": true
+    },
+    "accepted_production_volume": {
+      "python": 12491260,
+      "sql": 12491260,
+      "match": true
+    },
+    "downtime_duration": {
+      "python": 91281,
+      "sql": 91281,
+      "match": true
+    },
+    "planned_downtime": {
+      "python": 47662,
+      "sql": 47662,
+      "match": true
+    },
+    "unplanned_downtime": {
+      "python": 43619,
+      "sql": 43619,
+      "match": true
+    },
+    "recurring_quality_issues": {
+      "python": 93,
+      "sql": 93,
+      "match": true
+    },
+    "active_engineering_projects": {
+      "python": 10,
+      "sql": 10,
+      "match": true
+    },
+    "project_completion_rate": {
+      "python": 0.4583333333333333,
+      "sql": 0.4583333333333333,
+      "match": true
+    },
+    "on_time_project_completion": {
+      "python": 0.18181818181818182,
+      "sql": 0.18181818181818182,
+      "match": true
+    },
+    "on_time_milestone_completion": {
+      "python": 0.40476190476190477,
+      "sql": 0.40476190476190477,
+      "match": true
+    },
+    "open_deviations": {
+      "python": 21,
+      "sql": 21,
+      "match": true
+    },
+    "overdue_deviations": {
+      "python": 15,
+      "sql": 15,
+      "match": true
+    },
+    "outstanding_engineering_actions": {
+      "python": 38,
+      "sql": 38,
+      "match": true
+    },
+    "overdue_actions": {
+      "python": 26,
+      "sql": 26,
+      "match": true
+    },
+    "average_issue_resolution_time": {
+      "python": 16.048076923076923,
+      "sql": 16.048076923076923,
+      "match": true
+    },
+    "corrective_action_completion_rate": {
+      "python": 0.768,
+      "sql": 0.768,
+      "match": true
+    }
+  },
+  "defect_counts_by_category_match": true,
+  "monthly_line_metrics_match": true,
+  "recurrence_rule_match": true
+}

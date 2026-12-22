@@ -1,0 +1,3 @@
+../../release_venv/bin/python --version
+Python 3.12.16
+EXIT=0

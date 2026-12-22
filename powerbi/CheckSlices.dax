@@ -1,0 +1,15 @@
+EVALUATE
+FILTER(
+    SUMMARIZECOLUMNS('Calendar'[month], Lines[line_id],
+        "produced_units", [Produced units],
+        "rejected_units", [Rejected units],
+        "accepted_production_volume", [Accepted units],
+        "defective_units", [Defective units],
+        "planned_downtime", [Planned minutes],
+        "unplanned_downtime", [Unplanned minutes],
+        "downtime_duration", [Downtime minutes],
+        "packaging_defect_rate", [Defect rate],
+        "rejection_rate", [Rejection rate]),
+    [produced_units] > 0
+)
+ORDER BY 'Calendar'[month], Lines[line_id]

@@ -1,0 +1,31 @@
+Checkpoint 02 input · SHA256 6c2a725fd2a8c8a5119ae1a17e44a34b751b5e92f6691036051a55c73c8c3cd1
+ZIP integrity and case-insensitive uniqueness OK. Longest relative path 129
+PASS path with spaces and Danish characters, two configurations changed only ExportFolder on a disposable copy
+Viewport overflow in pixels (document, Streamlit only if present), then page errors
+Chromium 141.0.7390.0
+PASS Keyboard June selection and return
+Scroll 0 nan []
+PASS Keyboard horizontal table
+PASS Guide dialog Escape
+PASS Case explorer keyboard and empty search
+Chromium 141.0.7390.0
+Error 0 0 []
+PASS Empty notes rejected
+PASS Narrow draft review and export unlock
+WeeklyMobile 0 0 []
+PASS Mobile weekly KPI table
+QuoteMobile 0 0 []
+PASS Narrow document review
+Long 0 0 []
+PASS 16 turns / 32 messages and disabled input
+PASS Reset and fresh trend
+InputMobile 0 0 []
+MobileEvidence 0 0 []
+PASS Narrow chart and evidence
+PASS Overview L03 June P01 Day · 23,392 accepted / 24,384 produced · 3.74% defect / 4.07% rejection
+Slice 0 nan []
+PASS desktop report initial 30 failures
+PASS initial launch to chat
+Tab after entry Send
+PASS invalid encoding warning and export withheld
+PASS recovery from upload error

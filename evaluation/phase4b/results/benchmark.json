@@ -1,0 +1,162 @@
+{
+  "scope": "scripted local wall time only, no humans or API calls",
+  "host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "python": "3.12.16",
+    "sqlite": "3.55.0",
+    "clock": "perf_counter_ns"
+  },
+  "warmup_pairs": 1,
+  "measured_pairs": 12,
+  "summary": {
+    "worksheet": {
+      "median_ms": 6.952693,
+      "q1_ms": 6.408004,
+      "q3_ms": 7.3814910000000005,
+      "min_ms": 6.21115,
+      "max_ms": 7.914227
+    },
+    "automated": {
+      "median_ms": 24.770617,
+      "q1_ms": 22.133210249999998,
+      "q3_ms": 28.97703675,
+      "min_ms": 20.749698,
+      "max_ms": 30.850296
+    }
+  },
+  "pairs": [
+    {
+      "order": [
+        "worksheet",
+        "automated"
+      ],
+      "ms": {
+        "worksheet": 6.21115,
+        "automated": 20.969782
+      },
+      "match": true
+    },
+    {
+      "order": [
+        "automated",
+        "worksheet"
+      ],
+      "ms": {
+        "automated": 20.749698,
+        "worksheet": 6.415282
+      },
+      "match": true
+    },
+    {
+      "order": [
+        "worksheet",
+        "automated"
+      ],
+      "ms": {
+        "worksheet": 6.319021,
+        "automated": 22.087956
+      },
+      "match": true
+    },
+    {
+      "order": [
+        "automated",
+        "worksheet"
+      ],
+      "ms": {
+        "automated": 22.148295,
+        "worksheet": 7.119198
+      },
+      "match": true
+    },
+    {
+      "order": [
+        "worksheet",
+        "automated"
+      ],
+      "ms": {
+        "worksheet": 7.267406,
+        "automated": 23.386658
+      },
+      "match": true
+    },
+    {
+      "order": [
+        "automated",
+        "worksheet"
+      ],
+      "ms": {
+        "automated": 30.850296,
+        "worksheet": 7.914227
+      },
+      "match": true
+    },
+    {
+      "order": [
+        "worksheet",
+        "automated"
+      ],
+      "ms": {
+        "worksheet": 6.786188,
+        "automated": 24.715992
+      },
+      "match": true
+    },
+    {
+      "order": [
+        "automated",
+        "worksheet"
+      ],
+      "ms": {
+        "automated": 30.702434,
+        "worksheet": 7.723746
+      },
+      "match": true
+    },
+    {
+      "order": [
+        "worksheet",
+        "automated"
+      ],
+      "ms": {
+        "worksheet": 7.76685,
+        "automated": 28.487767
+      },
+      "match": true
+    },
+    {
+      "order": [
+        "automated",
+        "worksheet"
+      ],
+      "ms": {
+        "automated": 24.825242,
+        "worksheet": 6.503202
+      },
+      "match": true
+    },
+    {
+      "order": [
+        "worksheet",
+        "automated"
+      ],
+      "ms": {
+        "worksheet": 6.38617,
+        "automated": 30.444846
+      },
+      "match": true
+    },
+    {
+      "order": [
+        "automated",
+        "worksheet"
+      ],
+      "ms": {
+        "automated": 28.366658,
+        "worksheet": 7.240266
+      },
+      "match": true
+    }
+  ]
+}

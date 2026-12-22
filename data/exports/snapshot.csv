@@ -1,0 +1,2 @@
+seed,start_date,as_of_date,intervention_date,shifts_per_day,project_count,inject_data_quality_issues,repeat_window_days,synthetic
+42,2026-01-01,2026-11-30,2026-07-01,2,24,True,90,1

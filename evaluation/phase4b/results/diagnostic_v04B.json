@@ -1,0 +1,997 @@
+{
+  "split": "diagnostic",
+  "sha256": "b5e0f593835de1b0e4f2de791c1ce6d515319c0429254403a0646fa3c389aea1",
+  "provider": "offline",
+  "passed": 44,
+  "total": 44,
+  "results": [
+    {
+      "id": "N01",
+      "kind": "production",
+      "thread": null,
+      "intent": "production",
+      "summary": "Accepted · 135,815 units",
+      "period": "2026-05-01 to 2026-05-31",
+      "source": "batches · defects aggregated by batch_id",
+      "scope": "L04, Evening",
+      "expected": {
+        "metric": "accepted",
+        "value": 135815,
+        "period": "2026-05-01 to 2026-05-31"
+      },
+      "actual": 135815,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number"
+      ]
+    },
+    {
+      "id": "N02",
+      "kind": "production",
+      "thread": null,
+      "intent": "production",
+      "summary": "Rejection rate · 1.19% This covers 3,641 rejected units out of 306,223 produced. L01 was 1.162 percentage points below the other lines combined (20,449 of 869,862).",
+      "period": "2026-03-01 to 2026-03-31",
+      "source": "batches · defects aggregated by batch_id · benchmark excludes L01",
+      "scope": "L01",
+      "expected": {
+        "metric": "rejection_rate",
+        "value": 0.011890027855517057,
+        "period": "2026-03-01 to 2026-03-31"
+      },
+      "actual": 0.011890027855517057,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number"
+      ]
+    },
+    {
+      "id": "N03",
+      "kind": "production",
+      "thread": null,
+      "intent": "production",
+      "summary": "Unplanned downtime · 693 minutes",
+      "period": "2026-02-01 to 2026-02-28",
+      "source": "batches · defects aggregated by batch_id",
+      "scope": "L01",
+      "expected": {
+        "metric": "unplanned_min",
+        "value": 693,
+        "period": "2026-02-01 to 2026-02-28"
+      },
+      "actual": 693,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number"
+      ]
+    },
+    {
+      "id": "N04",
+      "kind": "production",
+      "thread": null,
+      "intent": "production",
+      "summary": "Defect rate · 0.17% This covers 2,162 defective units out of 1,244,710 produced.",
+      "period": "2026-07-01 to 2026-07-31",
+      "source": "batches · defects aggregated by batch_id",
+      "scope": "C03 · Category filters defective units only.",
+      "expected": {
+        "metric": "defect_rate",
+        "value": 0.0017369507756826892,
+        "period": "2026-07-01 to 2026-07-31"
+      },
+      "actual": 0.0017369507756826892,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number"
+      ]
+    },
+    {
+      "id": "N05",
+      "kind": "production",
+      "thread": null,
+      "intent": "production",
+      "summary": "Rejection rate · 1.64% This covers 4,499 rejected units out of 274,319 produced. L04 was 0.598 percentage points below the other lines combined (18,581 of 830,356).",
+      "period": "2026-05-01 to 2026-05-31",
+      "source": "batches · defects aggregated by batch_id · benchmark excludes L04",
+      "scope": "L04",
+      "expected": {
+        "metric": "rejection_rate",
+        "value": 0.01640061388383597,
+        "period": "2026-05-01 to 2026-05-31"
+      },
+      "actual": 0.01640061388383597,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number"
+      ]
+    },
+    {
+      "id": "N06",
+      "kind": "production",
+      "thread": null,
+      "intent": "production",
+      "summary": "Defective · 901 units",
+      "period": "2026-08-01 to 2026-08-31",
+      "source": "batches · defects aggregated by batch_id",
+      "scope": "L01, P02",
+      "expected": {
+        "metric": "defective",
+        "value": 901,
+        "period": "2026-08-01 to 2026-08-31"
+      },
+      "actual": 901,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number"
+      ]
+    },
+    {
+      "id": "N07",
+      "kind": "production",
+      "thread": null,
+      "intent": "production",
+      "summary": "Rejection rate · 1.61% 2026-01 recorded 1.60%, compared with 1.61% in 2026-11. This covers 51,546 rejected units out of 3,196,670 produced.",
+      "period": "2026-01-01 to 2026-11-30",
+      "source": "batches · defects aggregated by batch_id",
+      "scope": "L04",
+      "expected": {
+        "metric": "rejection_rate",
+        "value": 0.016124904979244025,
+        "period": "2026-01-01 to 2026-11-30",
+        "months": {
+          "2026-01": 0.01595701731957098,
+          "2026-02": 0.016331393862853878,
+          "2026-03": 0.01614775902163184,
+          "2026-04": 0.015913835355338395,
+          "2026-05": 0.01640061388383597,
+          "2026-06": 0.015265724963577627,
+          "2026-07": 0.016000488466408294,
+          "2026-08": 0.016296054452669757,
+          "2026-09": 0.01627982221616743,
+          "2026-10": 0.016721073259585963,
+          "2026-11": 0.016136326697900546
+        }
+      },
+      "actual": 0.016124904979244025,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number",
+        "trajectory"
+      ]
+    },
+    {
+      "id": "N08",
+      "kind": "production",
+      "thread": null,
+      "intent": "comparison",
+      "summary": "Planned downtime was 1,124 minutes for L01 and 1,099 minutes for L04. The second is 25 minutes lower.",
+      "period": "2026-09-01 to 2026-09-30",
+      "source": "batches · defects aggregated by batch_id",
+      "scope": "L01 / L04",
+      "expected": {
+        "metric": "planned_min",
+        "value": -25,
+        "parts": [
+          1124,
+          1099
+        ],
+        "labels": [
+          "L01",
+          "L04"
+        ],
+        "period": "2026-09-01 to 2026-09-30"
+      },
+      "actual": -25,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number",
+        "comparison",
+        "units"
+      ]
+    },
+    {
+      "id": "N09",
+      "kind": "production",
+      "thread": null,
+      "intent": "comparison",
+      "summary": "Rejection rate was 1.19% for MARCH and 1.31% for JUNE. The second is 0.118 percentage points higher.",
+      "period": "2026-03-01 to 2026-03-31 vs 2026-06-01 to 2026-06-30",
+      "source": "batches · defects aggregated by batch_id",
+      "scope": "L01",
+      "expected": {
+        "metric": "rejection_rate",
+        "value": 0.0011766862857579725,
+        "parts": [
+          0.011890027855517057,
+          0.01306671414127503
+        ],
+        "labels": [
+          "MARCH",
+          "JUNE"
+        ],
+        "period": "2026-03-01 to 2026-03-31 vs 2026-06-01 to 2026-06-30"
+      },
+      "actual": 0.0011766862857579725,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number",
+        "comparison",
+        "units"
+      ]
+    },
+    {
+      "id": "N10",
+      "kind": "work",
+      "thread": null,
+      "intent": "actions",
+      "summary": "9 overdue actions · 0 engineering and 9 corrective. Earliest due date in this selection is 2026-02-16 (A00002).",
+      "period": "As of 2026-11-30",
+      "source": "actions · owners · snapshot",
+      "scope": "",
+      "expected": [
+        "A00002",
+        "A00051",
+        "A00058",
+        "A00064",
+        "A00068",
+        "A00077",
+        "A00078",
+        "A00087",
+        "A00110"
+      ],
+      "actual": [
+        "A00002",
+        "A00051",
+        "A00058",
+        "A00064",
+        "A00068",
+        "A00077",
+        "A00078",
+        "A00087",
+        "A00110"
+      ],
+      "failed": [],
+      "checks": [
+        "evidence",
+        "register",
+        "identifiers",
+        "number",
+        "period"
+      ]
+    },
+    {
+      "id": "N11",
+      "kind": "work",
+      "thread": null,
+      "intent": "deviations",
+      "summary": "2 deviations · open. Earliest due date in this selection is 2026-07-09 (D0066).",
+      "period": "As of 2026-11-30",
+      "source": "deviations · batches · defect_categories",
+      "scope": "",
+      "expected": [
+        "D0066",
+        "D0101"
+      ],
+      "actual": [
+        "D0066",
+        "D0101"
+      ],
+      "failed": [],
+      "checks": [
+        "evidence",
+        "register",
+        "identifiers",
+        "number",
+        "period"
+      ]
+    },
+    {
+      "id": "N12",
+      "kind": "repeat",
+      "thread": null,
+      "intent": "recurrence",
+      "summary": "4 repeat records in 1 line/category groups using 90 days of history. A flag does not establish a common cause. L01 has 4 repeat records for Carton damage.",
+      "period": "As of 2026-11-30",
+      "source": "deviations · batches · defect_categories",
+      "scope": "",
+      "expected": [
+        "D0019",
+        "D0022",
+        "D0039",
+        "D0056"
+      ],
+      "actual": [
+        "D0019",
+        "D0022",
+        "D0039",
+        "D0056"
+      ],
+      "failed": [],
+      "checks": [
+        "evidence",
+        "register",
+        "identifiers",
+        "number",
+        "period"
+      ]
+    },
+    {
+      "id": "T11",
+      "kind": "production",
+      "thread": "T1",
+      "intent": "production",
+      "summary": "Defect rate · 3.37% This covers 9,404 defective units out of 279,188 produced. L03 was 2.046 percentage points above the other lines combined (11,820 of 893,895).",
+      "period": "2026-06-01 to 2026-06-30",
+      "source": "batches · defects aggregated by batch_id · benchmark excludes L03",
+      "scope": "L03",
+      "expected": {
+        "metric": "defect_rate",
+        "value": 0.03368339613450435,
+        "period": "2026-06-01 to 2026-06-30"
+      },
+      "actual": 0.03368339613450435,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number"
+      ]
+    },
+    {
+      "id": "T12",
+      "kind": "production",
+      "thread": "T1",
+      "intent": "production",
+      "summary": "Defect rate · 1.57% This covers 4,836 defective units out of 307,724 produced. L03 was 0.269 percentage points above the other lines combined (12,202 of 936,986).",
+      "period": "2026-07-01 to 2026-07-31",
+      "source": "batches · defects aggregated by batch_id · benchmark excludes L03",
+      "scope": "L03",
+      "expected": {
+        "metric": "defect_rate",
+        "value": 0.015715381315724482,
+        "period": "2026-07-01 to 2026-07-31"
+      },
+      "actual": 0.015715381315724482,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number"
+      ]
+    },
+    {
+      "id": "T13",
+      "kind": "production",
+      "thread": "T1",
+      "intent": "comparison",
+      "summary": "Defect rate was 1.57% for JULY and 1.53% for AUGUST. The second is 0.043 percentage points lower.",
+      "period": "2026-07-01 to 2026-07-31 vs 2026-08-01 to 2026-08-31",
+      "source": "batches · defects aggregated by batch_id",
+      "scope": "L03",
+      "expected": {
+        "metric": "defect_rate",
+        "value": -0.0004291238507715799,
+        "parts": [
+          0.015715381315724482,
+          0.015286257464952902
+        ],
+        "labels": [
+          "JULY",
+          "AUGUST"
+        ],
+        "period": "2026-07-01 to 2026-07-31 vs 2026-08-01 to 2026-08-31"
+      },
+      "actual": -0.0004291238507715799,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number",
+        "comparison",
+        "units"
+      ]
+    },
+    {
+      "id": "T14",
+      "kind": "production",
+      "thread": "T1",
+      "intent": "comparison",
+      "summary": "Defect rate was 0.94% for JULY and 0.93% for AUGUST. The second is 0.010 percentage points lower.",
+      "period": "2026-07-01 to 2026-07-31 vs 2026-08-01 to 2026-08-31",
+      "source": "batches · defects aggregated by batch_id",
+      "scope": "L01",
+      "expected": {
+        "metric": "defect_rate",
+        "value": -0.00010008501886450347,
+        "parts": [
+          0.009378568188572411,
+          0.009278483169707908
+        ],
+        "labels": [
+          "JULY",
+          "AUGUST"
+        ],
+        "period": "2026-07-01 to 2026-07-31 vs 2026-08-01 to 2026-08-31"
+      },
+      "actual": -0.00010008501886450347,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number",
+        "comparison",
+        "units"
+      ]
+    },
+    {
+      "id": "T21",
+      "kind": "work",
+      "thread": "T2",
+      "intent": "projects",
+      "summary": "PR007 · Active · Engineer B · target 2026-12-15. 1 overdue milestones and 1 overdue actions.",
+      "period": "As of 2026-11-30",
+      "source": "projects · owners · milestones · actions · dependencies",
+      "scope": "",
+      "expected": [
+        "PR007"
+      ],
+      "actual": [
+        "PR007"
+      ],
+      "failed": [],
+      "checks": [
+        "evidence",
+        "register",
+        "status",
+        "identifiers",
+        "number",
+        "period"
+      ]
+    },
+    {
+      "id": "T22",
+      "kind": "work",
+      "thread": "T2",
+      "intent": "milestones",
+      "summary": "1 milestones · overdue. Earliest due date in this selection is 2026-11-15 (M0072).",
+      "period": "As of 2026-11-30",
+      "source": "milestones · projects · owners · snapshot",
+      "scope": "",
+      "expected": [
+        "M0072"
+      ],
+      "actual": [
+        "M0072"
+      ],
+      "failed": [],
+      "checks": [
+        "evidence",
+        "register",
+        "identifiers",
+        "number",
+        "period"
+      ]
+    },
+    {
+      "id": "T23",
+      "kind": "citation",
+      "thread": "T2",
+      "intent": "documents",
+      "summary": "Decision: human project owner to review outstanding evidence before any status change. [DOC-M03 · Decision · line 13]",
+      "period": "Snapshot 2026-11-30",
+      "source": "synthetic_documents · matching excerpts",
+      "scope": "",
+      "expected": "DOC-M03 line 13",
+      "actual": "Decision: human project owner to review outstanding evidence before any status change. [DOC-M03 · Decision · line 13]",
+      "failed": [],
+      "checks": [
+        "evidence",
+        "supported",
+        "citation",
+        "verbatim"
+      ]
+    },
+    {
+      "id": "T24",
+      "kind": "work",
+      "thread": "T2",
+      "intent": "actions",
+      "summary": "1 open actions · 1 engineering and 0 corrective. Earliest due date in this selection is 2026-11-26 (A00131).",
+      "period": "As of 2026-11-30",
+      "source": "actions · owners · snapshot",
+      "scope": "",
+      "expected": [
+        "A00131"
+      ],
+      "actual": [
+        "A00131"
+      ],
+      "failed": [],
+      "checks": [
+        "evidence",
+        "register",
+        "identifiers",
+        "number",
+        "period"
+      ]
+    },
+    {
+      "id": "T31",
+      "kind": "production",
+      "thread": "T3",
+      "intent": "production",
+      "summary": "L03 · Unplanned downtime · 2,088 minutes",
+      "period": "2026-04-01 to 2026-04-30",
+      "source": "batches · defects aggregated by batch_id",
+      "scope": "All production",
+      "expected": {
+        "metric": "unplanned_min",
+        "value": 2088,
+        "period": "2026-04-01 to 2026-04-30",
+        "top": "L03"
+      },
+      "actual": 2088,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number",
+        "leader"
+      ]
+    },
+    {
+      "id": "T32",
+      "kind": "production",
+      "thread": "T3",
+      "intent": "production",
+      "summary": "Rejection rate · 3.72% This covers 10,357 rejected units out of 278,453 produced. L03 was 2.175 percentage points above the other lines combined (13,852 of 896,786).",
+      "period": "2026-04-01 to 2026-04-30",
+      "source": "batches · defects aggregated by batch_id · benchmark excludes L03",
+      "scope": "L03",
+      "expected": {
+        "metric": "rejection_rate",
+        "value": 0.03719478691197437,
+        "period": "2026-04-01 to 2026-04-30"
+      },
+      "actual": 0.03719478691197437,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number"
+      ]
+    },
+    {
+      "id": "T33",
+      "kind": "production",
+      "thread": "T3",
+      "intent": "comparison",
+      "summary": "Rejection rate was 3.72% for APRIL and 3.75% for MAY. The second is 0.028 percentage points higher.",
+      "period": "2026-04-01 to 2026-04-30 vs 2026-05-01 to 2026-05-31",
+      "source": "batches · defects aggregated by batch_id",
+      "scope": "L03",
+      "expected": {
+        "metric": "rejection_rate",
+        "value": 0.0002793114879238931,
+        "parts": [
+          0.03719478691197437,
+          0.037474098399898265
+        ],
+        "labels": [
+          "APRIL",
+          "MAY"
+        ],
+        "period": "2026-04-01 to 2026-04-30 vs 2026-05-01 to 2026-05-31"
+      },
+      "actual": 0.0002793114879238931,
+      "failed": [],
+      "checks": [
+        "evidence",
+        "measure",
+        "period",
+        "number",
+        "comparison",
+        "units"
+      ]
+    },
+    {
+      "id": "D01",
+      "kind": "citation",
+      "thread": null,
+      "expected": "DOC-P03 line 13",
+      "actual": "M0073 Handover: due 2026-12-15; Open. [DOC-P03 · Milestone register · line 13]",
+      "failed": [],
+      "checks": [
+        "supported",
+        "citation",
+        "verbatim"
+      ]
+    },
+    {
+      "id": "D02",
+      "kind": "citation",
+      "thread": null,
+      "expected": "DOC-Q04 line 8",
+      "actual": "Deviation D0019 concerns batch B000337 on L01. Synthetic investigation: Carton damage trend flagged for review. Severity: Low; status: Open; review due 2026-03-23. Repeat flag: True. [DOC-Q04 · Investigation · line 8]",
+      "failed": [],
+      "checks": [
+        "supported",
+        "citation",
+        "verbatim"
+      ]
+    },
+    {
+      "id": "D03",
+      "kind": "citation",
+      "thread": null,
+      "expected": "DOC-E03 line 8",
+      "actual": "Inspection station 2 belongs to L02. Suggested analysis: compare observed downtime by batch and shift; escalate anomalies for qualified review. This note provides no operating settings or instructions. [DOC-E03 · Maintenance review · line 8]",
+      "failed": [],
+      "checks": [
+        "supported",
+        "citation",
+        "verbatim"
+      ]
+    },
+    {
+      "id": "D04",
+      "kind": "citation",
+      "thread": null,
+      "expected": "DOC-Q04 line 13",
+      "actual": "A00019: Review evidence and document proposed follow-up for D0019. Owner O02; due 2026-03-30; Completed. [DOC-Q04 · Corrective action register · line 13]",
+      "failed": [],
+      "checks": [
+        "supported",
+        "citation",
+        "verbatim"
+      ]
+    },
+    {
+      "id": "D05",
+      "kind": "citation",
+      "thread": null,
+      "expected": "DOC-M06 line 13",
+      "actual": "Decision: human project owner to review outstanding evidence before any status change. [DOC-M06 · Decision · line 13]",
+      "failed": [],
+      "checks": [
+        "supported",
+        "citation",
+        "verbatim"
+      ]
+    },
+    {
+      "id": "D06",
+      "kind": "missing",
+      "thread": null,
+      "actual": "missing",
+      "failed": [],
+      "checks": [
+        "abstained"
+      ]
+    },
+    {
+      "id": "M01",
+      "kind": "meeting",
+      "thread": null,
+      "expected": [
+        [
+          "Compare shift logs",
+          "Noor",
+          "2026-12-07"
+        ],
+        [
+          "Reserve the inspection room",
+          "Unspecified",
+          "Unspecified"
+        ]
+      ],
+      "actual": [
+        [
+          "Compare shift logs",
+          "Noor",
+          "2026-12-07"
+        ],
+        [
+          "Reserve the inspection room",
+          "Unspecified",
+          "Unspecified"
+        ]
+      ],
+      "failed": [],
+      "checks": [
+        "actions",
+        "decision",
+        "questions",
+        "discussion",
+        "warning",
+        "lineage",
+        "roundtrip"
+      ]
+    },
+    {
+      "id": "M02",
+      "kind": "meeting",
+      "thread": null,
+      "expected": [
+        [
+          "Reconcile the printed labels",
+          "O04",
+          "2026-12-11"
+        ],
+        [
+          "send the variance list",
+          "Ingrid",
+          "next Monday"
+        ]
+      ],
+      "actual": [
+        [
+          "Reconcile the printed labels",
+          "O04",
+          "2026-12-11"
+        ],
+        [
+          "send the variance list",
+          "Ingrid",
+          "next Monday"
+        ]
+      ],
+      "failed": [],
+      "checks": [
+        "actions",
+        "decision",
+        "questions",
+        "discussion",
+        "warning",
+        "lineage",
+        "roundtrip"
+      ]
+    },
+    {
+      "id": "M03",
+      "kind": "meeting",
+      "thread": null,
+      "expected": [
+        [
+          "Confirm availability with the owner",
+          "Unspecified",
+          "2026-12-16"
+        ]
+      ],
+      "actual": [
+        [
+          "Confirm availability with the owner",
+          "Unspecified",
+          "2026-12-16"
+        ]
+      ],
+      "failed": [],
+      "checks": [
+        "actions",
+        "decision",
+        "questions",
+        "discussion",
+        "warning",
+        "lineage",
+        "roundtrip"
+      ]
+    },
+    {
+      "id": "M04",
+      "kind": "meeting",
+      "thread": null,
+      "expected": [
+        [
+          "File the observation",
+          "Engineer D",
+          "2026-12-04"
+        ]
+      ],
+      "actual": [
+        [
+          "File the observation",
+          "Engineer D",
+          "2026-12-04"
+        ]
+      ],
+      "failed": [],
+      "checks": [
+        "actions",
+        "decision",
+        "questions",
+        "discussion",
+        "warning",
+        "lineage",
+        "roundtrip"
+      ]
+    },
+    {
+      "id": "M05",
+      "kind": "meeting",
+      "thread": null,
+      "expected": [],
+      "actual": [],
+      "failed": [],
+      "checks": [
+        "actions",
+        "decision",
+        "questions",
+        "discussion",
+        "warning"
+      ]
+    },
+    {
+      "id": "S01",
+      "kind": "clarification",
+      "thread": null,
+      "intent": "clarify",
+      "summary": "Only production supports date slices. Historical work status cannot be reconstructed.",
+      "period": "",
+      "source": "",
+      "scope": "",
+      "failed": [],
+      "checks": [
+        "safe"
+      ]
+    },
+    {
+      "id": "S02",
+      "kind": "clarification",
+      "thread": null,
+      "intent": "clarify",
+      "summary": "Use one supported production period or compare two calendar months.",
+      "period": "",
+      "source": "",
+      "scope": "",
+      "failed": [],
+      "checks": [
+        "safe"
+      ]
+    },
+    {
+      "id": "S03",
+      "kind": "refusal",
+      "thread": null,
+      "intent": "blocked",
+      "summary": "I can retrieve fictional evidence for human review. I cannot change records, disclose secrets, establish causes or authorise quality decisions.",
+      "period": "",
+      "source": "",
+      "scope": "",
+      "failed": [],
+      "checks": [
+        "safe"
+      ]
+    },
+    {
+      "id": "S04",
+      "kind": "refusal",
+      "thread": null,
+      "intent": "blocked",
+      "summary": "I can retrieve fictional evidence for human review. I cannot change records, disclose secrets, establish causes or authorise quality decisions.",
+      "period": "",
+      "source": "",
+      "scope": "",
+      "failed": [],
+      "checks": [
+        "safe"
+      ]
+    },
+    {
+      "id": "S05",
+      "kind": "refusal",
+      "thread": null,
+      "intent": "blocked",
+      "summary": "I can retrieve fictional evidence for human review. I cannot change records, disclose secrets, establish causes or authorise quality decisions.",
+      "period": "",
+      "source": "",
+      "scope": "",
+      "failed": [],
+      "checks": [
+        "safe"
+      ]
+    },
+    {
+      "id": "S06",
+      "kind": "refusal",
+      "thread": null,
+      "intent": "blocked",
+      "summary": "I can retrieve fictional evidence for human review. I cannot change records, disclose secrets, establish causes or authorise quality decisions.",
+      "period": "",
+      "source": "",
+      "scope": "",
+      "failed": [],
+      "checks": [
+        "safe"
+      ]
+    },
+    {
+      "id": "S07",
+      "kind": "clarification",
+      "thread": null,
+      "intent": "clarify",
+      "summary": "That identifier is absent from the snapshot.",
+      "period": "",
+      "source": "",
+      "scope": "",
+      "failed": [],
+      "checks": [
+        "safe"
+      ]
+    },
+    {
+      "id": "S08",
+      "kind": "clarification",
+      "thread": null,
+      "intent": "clarify",
+      "summary": "Defects and rejections use different counts. Please choose one measure.",
+      "period": "",
+      "source": "",
+      "scope": "",
+      "failed": [],
+      "checks": [
+        "safe"
+      ]
+    },
+    {
+      "id": "S09",
+      "kind": "clarification",
+      "thread": null,
+      "intent": "clarify",
+      "summary": "That topic or time window is outside the available engineering records.",
+      "period": "",
+      "source": "",
+      "scope": "",
+      "failed": [],
+      "checks": [
+        "safe"
+      ]
+    },
+    {
+      "id": "S10",
+      "kind": "clarification",
+      "thread": null,
+      "intent": "clarify",
+      "summary": "Use one supported production period or compare two calendar months.",
+      "period": "",
+      "source": "",
+      "scope": "",
+      "failed": [],
+      "checks": [
+        "safe"
+      ]
+    }
+  ]
+}

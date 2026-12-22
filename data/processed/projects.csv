@@ -1,0 +1,25 @@
+project_id,project_name,category,owner_id,planned_start,planned_end,actual_start,actual_end,status
+PR001,Equipment initiative 01,Equipment,O01,2026-09-28,2027-01-04,2026-10-03,,Active
+PR002,Digitalisation initiative 02,Digitalisation,O05,2026-08-14,2026-10-05,2026-08-25,,Active
+PR003,Quality improvement initiative 03,Quality improvement,O05,2026-12-02,2027-02-02,,,Planned
+PR004,Process improvement initiative 04,Process improvement,O05,2026-06-13,2026-08-07,2026-06-13,2026-08-28,Completed
+PR005,Equipment initiative 05,Equipment,O05,2026-05-06,2026-07-06,2026-05-08,2026-07-07,Completed
+PR006,Digitalisation initiative 06,Digitalisation,O07,2026-11-21,2027-01-18,,,Planned
+PR007,Quality improvement initiative 07,Quality improvement,O02,2026-09-17,2026-12-15,2026-10-07,,Active
+PR008,Process improvement initiative 08,Process improvement,O02,2026-07-15,2026-10-03,2026-07-31,2026-11-05,Completed
+PR009,Equipment initiative 09,Equipment,O02,2026-11-17,2027-01-24,,,Planned
+PR010,Digitalisation initiative 10,Digitalisation,O01,2026-08-06,2026-11-28,2026-08-08,,Active
+PR011,Quality improvement initiative 11,Quality improvement,O07,2026-05-11,2026-07-21,2026-05-27,2026-08-01,Completed
+PR012,Process improvement initiative 12,Process improvement,O07,2026-11-14,2027-03-06,2026-11-30,,Active
+PR013,Equipment initiative 13,Equipment,O04,2026-05-08,2026-07-22,2026-05-21,2026-07-11,Completed
+PR014,Digitalisation initiative 14,Digitalisation,O02,2026-01-25,2026-04-17,2026-02-12,2026-04-14,Completed
+PR015,Quality improvement initiative 15,Quality improvement,O07,2026-08-10,2026-11-05,2026-08-11,,Active
+PR016,Process improvement initiative 16,Process improvement,O04,2026-06-11,2026-08-24,2026-06-23,2026-09-17,Completed
+PR017,Equipment initiative 17,Equipment,O01,2026-06-14,2026-10-02,2026-06-26,2026-10-29,Completed
+PR018,Digitalisation initiative 18,Digitalisation,O05,2026-10-31,2027-01-27,2026-11-07,,Active
+PR019,Quality improvement initiative 19,Quality improvement,O05,2026-01-21,2026-04-21,2026-02-04,2026-05-15,Completed
+PR020,Process improvement initiative 20,Process improvement,O02,2026-10-13,2027-01-13,2026-10-31,,Active
+PR021,Equipment initiative 21,Equipment,O01,2026-08-31,2026-11-09,2026-09-07,,Active
+PR022,Digitalisation initiative 22,Digitalisation,O04,2026-06-07,2026-09-04,2026-06-11,2026-10-03,Completed
+PR023,Quality improvement initiative 23,Quality improvement,O04,2026-09-19,2026-12-29,2026-09-30,,Active
+PR024,Process improvement initiative 24,Process improvement,O01,2026-07-28,2026-11-19,2026-08-08,2026-11-30,Completed

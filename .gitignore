@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+.env
+*.db-journal
+*.db-wal
+*.db-shm
+build/
+dist/
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/unappliedChanges.json
+.streamlit/secrets.toml
+
+# Local-only project runs and native Desktop artifacts
+.env.*
+!.env.example
+**/.pbi/
+ci_run/
+demo_run/
+recovery/
+*.pbix
+*.pbit

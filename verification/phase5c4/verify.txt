@@ -1,0 +1,4 @@
+../../release_venv/bin/python verification/verify.py
+PASS 20 KPIs, 44 x 9 monthly line values, 5 categories, 24 project slices, 20 repeat groups and boundary fixtures
+PASS 19 tables, 31 relationships, 52 measures, 93 visual containers and 4 main pages + batch drill-through (static only)
+EXIT=0

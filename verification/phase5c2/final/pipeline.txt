@@ -1,0 +1,2 @@
+INFO Generated 11828 synthetic raw records across 12 tables
+INFO Accepted 11820 records, quarantined 8, reconciled 20 KPIs, created 24 documents

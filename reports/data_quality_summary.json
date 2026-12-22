@@ -1,0 +1,140 @@
+{
+  "synthetic": true,
+  "snapshot": "2026-11-30",
+  "tables": {
+    "lines": {
+      "raw": 4,
+      "accepted": 4,
+      "quarantined": 0
+    },
+    "equipment": {
+      "raw": 8,
+      "accepted": 8,
+      "quarantined": 0
+    },
+    "products": {
+      "raw": 3,
+      "accepted": 3,
+      "quarantined": 0
+    },
+    "owners": {
+      "raw": 7,
+      "accepted": 7,
+      "quarantined": 0
+    },
+    "defect_categories": {
+      "raw": 5,
+      "accepted": 5,
+      "quarantined": 0
+    },
+    "batches": {
+      "raw": 1908,
+      "accepted": 1904,
+      "quarantined": 4
+    },
+    "defects": {
+      "raw": 9522,
+      "accepted": 9519,
+      "quarantined": 3
+    },
+    "deviations": {
+      "raw": 125,
+      "accepted": 125,
+      "quarantined": 0
+    },
+    "projects": {
+      "raw": 24,
+      "accepted": 24,
+      "quarantined": 0
+    },
+    "milestones": {
+      "raw": 72,
+      "accepted": 72,
+      "quarantined": 0
+    },
+    "dependencies": {
+      "raw": 4,
+      "accepted": 4,
+      "quarantined": 0
+    },
+    "actions": {
+      "raw": 146,
+      "accepted": 145,
+      "quarantined": 1
+    }
+  },
+  "raw_fingerprints": {
+    "lines": {
+      "sha256": "1e9128d441656498255deebbcf2036fbb34c54006d9939035587db323400ad9e",
+      "rows": 4,
+      "path": "data/raw/lines.csv"
+    },
+    "equipment": {
+      "sha256": "e91e76e33664b9215f33ac761d3908392c58e6b0b0a716d776d5a584e7217bb8",
+      "rows": 8,
+      "path": "data/raw/equipment.csv"
+    },
+    "products": {
+      "sha256": "79b42ba8387dab7e6a9c4e3743299d1dcc2225961e5709c1128ee71abbbc9cac",
+      "rows": 3,
+      "path": "data/raw/products.csv"
+    },
+    "owners": {
+      "sha256": "602cc6d499f76fcbaff7c75429eef5268cc1f211751a6c5e7b1ec44f4f4a9e3e",
+      "rows": 7,
+      "path": "data/raw/owners.csv"
+    },
+    "defect_categories": {
+      "sha256": "65846cc1c98ab2403ef81ea810eb1d19ac4ecbed1e5b03163e1fe76e7ddf0c05",
+      "rows": 5,
+      "path": "data/raw/defect_categories.csv"
+    },
+    "batches": {
+      "sha256": "39f646b6e536cc67974fbab20b4da6e7921131903db0e4bba513d075e21b272a",
+      "rows": 1908,
+      "path": "data/raw/batches.csv"
+    },
+    "defects": {
+      "sha256": "c2a54d2967d8c41481f79798560a5aca043861410317e8e609070a1381cdaf91",
+      "rows": 9522,
+      "path": "data/raw/defects.csv"
+    },
+    "deviations": {
+      "sha256": "ee99c396f5910cc483212aa8ed63afbd7a95b48c9f8e109f2ee75f7c4bd8357d",
+      "rows": 125,
+      "path": "data/raw/deviations.csv"
+    },
+    "projects": {
+      "sha256": "72e2ecfea6a922b719bc349a67b8fc3a38ec81235abb9416f85afc2e4738d7a5",
+      "rows": 24,
+      "path": "data/raw/projects.csv"
+    },
+    "milestones": {
+      "sha256": "d4e8ccb5c6e4e1998db04813401d736b85ab118e29710f448b76c85ed5471845",
+      "rows": 72,
+      "path": "data/raw/milestones.csv"
+    },
+    "dependencies": {
+      "sha256": "5bd4581ba72b511baac579b5c5d9cae1dd509108f10f7abf771d95c6e4a5cb09",
+      "rows": 4,
+      "path": "data/raw/dependencies.csv"
+    },
+    "actions": {
+      "sha256": "a2ce7544d921befea88078e2688c85421e3cbb708b2569950f5f0e8e01e844c5",
+      "rows": 146,
+      "path": "data/raw/actions.csv"
+    }
+  },
+  "issue_counts": {
+    "BROKEN_REFERENCE": 3,
+    "INVALID_RANGE": 1,
+    "INVALID_TIMESTAMP": 1,
+    "INVALID_CATEGORY": 1,
+    "DUPLICATE_ID": 1,
+    "MISSING_REQUIRED": 1
+  },
+  "raw_rows": 11828,
+  "accepted_rows": 11820,
+  "quarantined_rows": 8,
+  "findings": 8
+}

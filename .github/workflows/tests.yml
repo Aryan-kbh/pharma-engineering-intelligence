@@ -1,0 +1,30 @@
+name: Engineering intelligence tests
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    env:
+      OPENAI_API_KEY: ""
+      PEI_LIVE_LIMIT: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: python -m pip install -r requirements.txt -r requirements-app.txt
+      - run: python -m pytest -q
+      - run: python -m pip check
+      - run: python main.py run --output ci_run
+      - run: python -m evaluation.run
+      - run: python -m evaluation.phase4b.integration
+      - run: python verification/phase5b/check_sources.py
+      - run: sha256sum -c verification/phase5c2/frozen.sha256

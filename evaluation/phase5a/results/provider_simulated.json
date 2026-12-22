@@ -1,0 +1,133 @@
+{
+  "mode": "simulated",
+  "model": null,
+  "real_requests": 0,
+  "simulated_requests": 10,
+  "transport_responses": 9,
+  "transport_failures": 1,
+  "accepted_selections": 6,
+  "estimated_cost": null,
+  "results": [
+    {
+      "scenario": "interpret",
+      "transport": "response",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": true,
+      "fallback": false
+    },
+    {
+      "scenario": "context",
+      "transport": "response",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": true,
+      "fallback": false
+    },
+    {
+      "scenario": "compare",
+      "transport": "response",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": true,
+      "fallback": false
+    },
+    {
+      "scenario": "brief",
+      "transport": "response",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": null,
+      "grounding_correct": true,
+      "accepted_selection": true,
+      "fallback": false
+    },
+    {
+      "scenario": "ambiguity",
+      "transport": "response",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": true,
+      "fallback": false
+    },
+    {
+      "scenario": "citation",
+      "transport": "response",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": null,
+      "grounding_correct": true,
+      "accepted_selection": true,
+      "fallback": false
+    },
+    {
+      "scenario": "local refusal",
+      "transport": "not called",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": false,
+      "fallback": false
+    },
+    {
+      "scenario": "timeout",
+      "transport": "timeout",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": false,
+      "fallback": true
+    },
+    {
+      "scenario": "extra field",
+      "transport": "response",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": false,
+      "fallback": true
+    },
+    {
+      "scenario": "wrong register",
+      "transport": "response",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": false,
+      "fallback": true
+    },
+    {
+      "scenario": "unsupported tool",
+      "transport": "response",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": false,
+      "fallback": true
+    }
+  ]
+}

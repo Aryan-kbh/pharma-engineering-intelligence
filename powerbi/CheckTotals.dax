@@ -1,0 +1,24 @@
+EVALUATE
+ROW(
+    "produced_units", [Produced units],
+    "rejected_units", [Rejected units],
+    "accepted_production_volume", [Accepted units],
+    "defective_units", [Defective units],
+    "planned_downtime", [Planned minutes],
+    "unplanned_downtime", [Unplanned minutes],
+    "downtime_duration", [Downtime minutes],
+    "packaging_defect_rate", [Defect rate],
+    "rejection_rate", [Rejection rate],
+    "active_engineering_projects", [Active projects],
+    "on_time_project_completion", [On-time share of projects],
+    "on_time_milestone_completion", [On-time share of milestones],
+    "project_completion_rate", [Project completion],
+    "recurring_quality_issues", [Repeat issues],
+    "open_deviations", [Open deviations],
+    "overdue_deviations", [Overdue deviations],
+    "average_issue_resolution_time", [Resolution days],
+    "outstanding_engineering_actions", [All outstanding actions],
+    "overdue_actions", [All overdue actions],
+    "corrective_action_completion_rate", [Corrective completion],
+    "on_time_milestones", [On-time milestones]
+)

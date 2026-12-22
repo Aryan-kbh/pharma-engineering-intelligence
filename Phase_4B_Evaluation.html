@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase 4B evaluation | Pharma Engineering Intelligence</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff4f7;color:#17354c;font:16px/1.53 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}main{max-width:950px;margin:26px auto;background:#fff;box-shadow:0 6px 26px #152b4012}header{background:#102e46;color:white;padding:35px 5% 30px;border-bottom:5px solid #10978d}article{padding:10px 5% 30px}h1{font-size:clamp(28px,4vw,39px);line-height:1.13;margin:14px 0 10px;letter-spacing:-.9px}h2{font-size:22px;letter-spacing:-.45px;margin:25px 0 7px}small,.eyebrow{font-size:12px;letter-spacing:1.35px;text-transform:uppercase;font-weight:650}header small{color:#99e1d8}.eyebrow{color:#006e69}header p{color:#d6e5f2;margin:0}p{margin:7px 0 13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:13px 0 4px}.stats div{padding:16px;background:#eef5fa;border-radius:6px;line-height:1.3}.stats strong{font-size:30px;display:block;font-weight:650;color:#164e90}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #dfe6ee;vertical-align:top}th{background:#eef4f7}td:nth-child(2),td:nth-child(3){white-space:nowrap}tr:last-child td{border-bottom:0}aside{background:#e8f6f3;padding:13px 16px;border-left:3px solid #007e79;margin:12px 0}footer{color:#466075;font-size:14px;border-top:1px solid #c8dce2;margin-top:22px;padding-top:14px}li{margin:6px 0}ul{padding-left:22px}.scroll{overflow-x:auto}section{break-inside:avoid}
+@media(max-width:620px){main{margin:0}.stats{grid-template-columns:1fr}.stats div{display:flex;align-items:center;gap:12px}.stats strong{font-size:24px}th,td{padding:7px 5px}body{font-size:15px}}
+@media print{body{background:white;font-size:10pt}main{box-shadow:none;margin:0}article,header{padding:8px}header,header small,header p{background:white;color:#102e46}h1{font-size:24pt}h2{margin-top:13px;font-size:15pt}.scroll{overflow:visible}table{font-size:9pt}th,td{padding:5px}.stats strong{font-size:18pt}footer{font-size:9pt}}
+</style>
+<main>
+<header><small>Pharma Engineering Intelligence &nbsp; / &nbsp; Phase 4B</small>
+<h1>Integration and evaluation results</h1>
+<p>22 December 2026 &nbsp; · &nbsp; Synthetic records through 30 November 2026 &nbsp; · &nbsp; Offline evaluation</p></header>
+<article>
+<div class="stats"><div><strong>221 / 221</strong>automated tests passed</div><div><strong>17 / 17</strong>analytical exports reproduced</div><div><strong>9 / 10</strong>reserve cases passed on first use</div></div>
+<p>The system reproduced the analytical snapshot and generated consistent weekly figures. The main failures involved language and context. In one conversation, a rejected request for a project update caused three later answers to lose the project scope.</p>
+<section><h2>How the assistant performed</h2>
+<p>We froze 54 new cases before the first run. Separate SQL queries, register IDs, exact document lines and manually specified meeting fields supplied the expected answers. Each turn counted once and had to pass every applicable check. The model provider was disabled.</p>
+<div class="scroll"><table>
+<thead><tr><th>Set</th><th>First run</th><th>Retest</th><th>What changed</th></tr></thead>
+<tbody><tr><td>Diagnostic · v0.4A</td><td>34 / 44</td><td>44 / 44</td><td>Corrected routing, project context, document selection and scope checks.</td></tr>
+<tr><td>Reserve · after diagnostic fixes</td><td>9 / 10</td><td>10 / 10</td><td>Distinguished “from line 4” from a date range. The January day shift had 144,356 accepted units.</td></tr></tbody></table></div>
+<p><strong>The retests measure regression behaviour.</strong> The reserve prompts were withheld from execution until after the first fixes. Both sets were authored within this project. They are small, and turns within conversations are correlated. These results cannot establish general AI accuracy.</p></section>
+<section><h2>What failed and why it mattered</h2>
+<ul>
+<li><strong>Context.</strong> Six of eleven diagnostic conversation turns passed initially. “Status update” triggered a write safeguard, and a request to switch lines added another comparison. All eleven passed on replay.</li>
+<li><strong>Measures and safety.</strong> “Minutes of” led to a document instead of downtime. “Scrapped” went unrecognised. The assistant silently dropped a second rate and a midnight shift filter. It now requests a supported scope for those last two cases. All four diagnostic adversarial requests were blocked on first use.</li>
+<li><strong>Evidence.</strong> A handover task due on 26 November was mistaken for PR007’s handover milestone due on 15 December. The corrected answer cites DOC-P03, line 13. All six meeting extraction scenarios across both sets passed on first use.</li>
+</ul></section>
+<section><h2>End-to-end reconciliation</h2>
+<p>A temporary rerun of the original 11,828 raw records reproduced 11,820 accepted records and eight quarantines. All 20 KPIs and 396 monthly line values matched SQL and the browser dashboard. Engineering action A00131 appeared under PR007 in the database, meeting DOC-M03, assistant and report. Both weekly exports matched the supplied samples.</p>
+<p>The project owner previously rendered all five Power BI pages in Desktop and reported matching visible baseline figures. This review checked source structure and exported data. Native DAX queries, filtering and drill-through still require verification.</p></section>
+<section><h2>Weekly reporting benchmark</h2>
+<p>Two scripts produced the same evidence sheet in all 12 measured pairs. The worksheet script exported seven queries and calculated totals. The reporting pipeline also ran integrity checks and wrote the management report in HTML and JSON.</p>
+<div class="scroll"><table><thead><tr><th>Local task</th><th>Median</th><th>Middle 50%</th></tr></thead>
+<tbody><tr><td>Scripted worksheet</td><td>6.95 ms</td><td>6.41 to 7.38 ms</td></tr>
+<tr><td>Automated report and evidence sheet</td><td>24.77 ms</td><td>22.13 to 28.98 ms</td></tr></tbody></table></div>
+<p>Linux x86-64, Python 3.12.16 and SQLite 3.55.0. One warm-up pair was discarded. Execution order alternated. Timings include local file writes and exclude interpreter startup.</p>
+<aside><strong>No human time saving was measured.</strong> The scripts do different amounts of work. Neither captures the time a person needs to read sources, reconcile exceptions, write a summary or review the result.</aside></section>
+<section><h2>Recommendations</h2><p>Verify disputed deadlines against the correct register. Before claiming broader reliability, test fresh questions written by independent reviewers and record genuine provider outcomes separately. For a time-saving estimate, compare reviewed reports of equal scope using timed human sessions.</p></section>
+<footer>No authorised API key was available. Zero live OpenAI requests were made. The ZIP includes the original 79 offline cases, the new datasets, per-case results, benchmark observations and local validation instructions. All records are fictional and require human review.</footer>
+</article></main></html>

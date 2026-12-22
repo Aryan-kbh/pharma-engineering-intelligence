@@ -1,0 +1,36 @@
+{
+  "name": "PEI",
+  "dataColors": [
+    "#2563B8",
+    "#00796F",
+    "#E79740",
+    "#7255B5",
+    "#328FB0",
+    "#B34329"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#102E46",
+  "tableAccent": "#2563B8",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "fontSize": 13,
+      "color": "#102E46"
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#102E46"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#102E46"
+    },
+    "callout": {
+      "fontFace": "Segoe UI",
+      "fontSize": 26,
+      "color": "#102E46"
+    }
+  }
+}

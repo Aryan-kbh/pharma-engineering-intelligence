@@ -1,0 +1,1988 @@
+{
+  "name": "PEI",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Calendar",
+        "columns": [
+          {
+            "name": "date",
+            "dataType": "dateTime",
+            "sourceColumn": "date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "isKey": true
+          },
+          {
+            "name": "year",
+            "dataType": "int64",
+            "sourceColumn": "year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month",
+            "dataType": "string",
+            "sourceColumn": "month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_name",
+            "dataType": "string",
+            "sourceColumn": "month_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "weekday",
+            "dataType": "string",
+            "sourceColumn": "weekday",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_after_snapshot",
+            "dataType": "int64",
+            "sourceColumn": "is_after_snapshot",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Calendar",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\calendar.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"date\", type date}, {\"year\", Int64.Type}, {\"month\", type text}, {\"month_name\", type text}, {\"weekday\", type text}, {\"is_after_snapshot\", Int64.Type}}, \"en-US\"),",
+                "    Production = Table.SelectRows(Typed, each [is_after_snapshot] = 0)",
+                "in",
+                "    Production"
+              ]
+            }
+          }
+        ],
+        "dataCategory": "Time"
+      },
+      {
+        "name": "RoleDates",
+        "columns": [
+          {
+            "name": "date",
+            "dataType": "dateTime",
+            "sourceColumn": "date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "isKey": true
+          },
+          {
+            "name": "year",
+            "dataType": "int64",
+            "sourceColumn": "year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month",
+            "dataType": "string",
+            "sourceColumn": "month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_name",
+            "dataType": "string",
+            "sourceColumn": "month_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "weekday",
+            "dataType": "string",
+            "sourceColumn": "weekday",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_after_snapshot",
+            "dataType": "int64",
+            "sourceColumn": "is_after_snapshot",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "RoleDates",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\calendar.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"date\", type date}, {\"year\", Int64.Type}, {\"month\", type text}, {\"month_name\", type text}, {\"weekday\", type text}, {\"is_after_snapshot\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "dataCategory": "Time"
+      },
+      {
+        "name": "Snapshot",
+        "columns": [
+          {
+            "name": "seed",
+            "dataType": "int64",
+            "sourceColumn": "seed",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "start_date",
+            "dataType": "dateTime",
+            "sourceColumn": "start_date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "as_of_date",
+            "dataType": "dateTime",
+            "sourceColumn": "as_of_date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "intervention_date",
+            "dataType": "dateTime",
+            "sourceColumn": "intervention_date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "shifts_per_day",
+            "dataType": "int64",
+            "sourceColumn": "shifts_per_day",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "project_count",
+            "dataType": "int64",
+            "sourceColumn": "project_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "inject_data_quality_issues",
+            "dataType": "boolean",
+            "sourceColumn": "inject_data_quality_issues",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "repeat_window_days",
+            "dataType": "int64",
+            "sourceColumn": "repeat_window_days",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "synthetic",
+            "dataType": "int64",
+            "sourceColumn": "synthetic",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Snapshot",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\snapshot.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"seed\", Int64.Type}, {\"start_date\", type date}, {\"as_of_date\", type date}, {\"intervention_date\", type date}, {\"shifts_per_day\", Int64.Type}, {\"project_count\", Int64.Type}, {\"inject_data_quality_issues\", type logical}, {\"repeat_window_days\", Int64.Type}, {\"synthetic\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Snapshot date",
+            "expression": "MAX(Snapshot[as_of_date])",
+            "displayFolder": "01 Production",
+            "formatString": "dd mmm yyyy"
+          },
+          {
+            "name": "Reporting context",
+            "expression": "\"SYNTHETIC    /    AS OF  \" & UPPER(FORMAT([Snapshot date], \"dd MMM yyyy\"))",
+            "displayFolder": "01 Production"
+          },
+          {
+            "name": "Produced units",
+            "expression": "COALESCE(SUM(Batches[produced_units]), 0)",
+            "displayFolder": "01 Production",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Rejected units",
+            "expression": "COALESCE(SUM(Batches[rejected_units]), 0)",
+            "displayFolder": "01 Production",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Accepted units",
+            "expression": "COALESCE(SUM(Batches[accepted_units]), 0)",
+            "displayFolder": "01 Production",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Defective units",
+            "expression": "COALESCE(SUM(Defects[defective_units]), 0)",
+            "displayFolder": "01 Production",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Planned minutes",
+            "expression": "COALESCE(SUM(Batches[planned_downtime_min]), 0)",
+            "displayFolder": "01 Production",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Unplanned minutes",
+            "expression": "COALESCE(SUM(Batches[unplanned_downtime_min]), 0)",
+            "displayFolder": "01 Production",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Downtime minutes",
+            "expression": "[Planned minutes] + [Unplanned minutes]",
+            "displayFolder": "01 Production",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Defect rate",
+            "expression": "DIVIDE([Defective units], [Produced units])",
+            "displayFolder": "01 Production",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Rejection rate",
+            "expression": "DIVIDE([Rejected units], [Produced units])",
+            "displayFolder": "01 Production",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Unplanned per shift",
+            "expression": "DIVIDE([Unplanned minutes], COUNTROWS(Batches))",
+            "displayFolder": "01 Production",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Before intervention",
+            "expression": "VAR CutoffDate = MAX(Snapshot[intervention_date]) RETURN CALCULATE([Defect rate], KEEPFILTERS(Batches[production_date] < CutoffDate))",
+            "displayFolder": "01 Production",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "From intervention",
+            "expression": "VAR CutoffDate = MAX(Snapshot[intervention_date]) RETURN CALCULATE([Defect rate], KEEPFILTERS(Batches[production_date] >= CutoffDate))",
+            "displayFolder": "01 Production",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Comparison caption",
+            "expression": "\"L03 simulation  /  split at \" & FORMAT(MAX(Snapshot[intervention_date]),\"dd MMM yyyy\") & \"  /  no causal inference\"",
+            "displayFolder": "01 Production"
+          },
+          {
+            "name": "Project days late",
+            "expression": "VAR CutoffDate = [Snapshot date] RETURN MAXX(FILTER(Projects, Projects[status] = \"Active\" && Projects[planned_end] < CutoffDate), DATEDIFF(Projects[planned_end], CutoffDate, DAY))",
+            "displayFolder": "02 Delivery",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Registered projects",
+            "expression": "COALESCE(COUNTROWS(Projects), 0)",
+            "displayFolder": "02 Delivery",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Active projects",
+            "expression": "COALESCE(COUNTROWS(FILTER(Projects, Projects[status] = \"Active\")), 0)",
+            "displayFolder": "02 Delivery",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Late active projects",
+            "expression": "VAR CutoffDate = [Snapshot date] RETURN COALESCE(COUNTROWS(FILTER(Projects, Projects[status] = \"Active\" && Projects[planned_end] < CutoffDate)), 0)",
+            "displayFolder": "02 Delivery",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Completed projects",
+            "expression": "COALESCE(COUNTROWS(FILTER(Projects, Projects[status] = \"Completed\")), 0)",
+            "displayFolder": "02 Delivery",
+            "formatString": "#,0"
+          },
+          {
+            "name": "On-time projects",
+            "expression": "COALESCE(COUNTROWS(FILTER(Projects, Projects[status] = \"Completed\" && Projects[actual_end] <= Projects[planned_end])), 0)",
+            "displayFolder": "02 Delivery",
+            "formatString": "#,0"
+          },
+          {
+            "name": "On-time share of projects",
+            "expression": "DIVIDE([On-time projects], [Completed projects])",
+            "displayFolder": "02 Delivery",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Completed milestones",
+            "expression": "COALESCE(COUNTROWS(FILTER(Milestones, Milestones[status] = \"Completed\")), 0)",
+            "displayFolder": "02 Delivery",
+            "formatString": "#,0"
+          },
+          {
+            "name": "On-time milestones",
+            "expression": "COALESCE(COUNTROWS(FILTER(Milestones, Milestones[status] = \"Completed\" && Milestones[completion_date] <= Milestones[due_date])), 0)",
+            "displayFolder": "02 Delivery",
+            "formatString": "#,0"
+          },
+          {
+            "name": "On-time share of milestones",
+            "expression": "DIVIDE([On-time milestones], [Completed milestones])",
+            "displayFolder": "02 Delivery",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Project completion",
+            "expression": "DIVIDE([Completed projects], [Registered projects])",
+            "displayFolder": "02 Delivery",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Late milestones",
+            "expression": "VAR CutoffDate = [Snapshot date] RETURN COALESCE(COUNTROWS(FILTER(Milestones, Milestones[status] <> \"Completed\" && Milestones[due_date] < CutoffDate)), 0)",
+            "displayFolder": "02 Delivery",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Deviation records",
+            "expression": "COALESCE(COUNTROWS(Deviations), 0)",
+            "displayFolder": "03 Improvement",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Repeat issues",
+            "expression": "COALESCE(COUNTROWS(FILTER(Deviations, Deviations[repeat_issue] = 1)), 0)",
+            "displayFolder": "03 Improvement",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Open deviations",
+            "expression": "COALESCE(COUNTROWS(FILTER(Deviations, Deviations[status] <> \"Resolved\")), 0)",
+            "displayFolder": "03 Improvement",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Overdue deviations",
+            "expression": "VAR CutoffDate = [Snapshot date] RETURN COALESCE(COUNTROWS(FILTER(Deviations, Deviations[status] <> \"Resolved\" && Deviations[due_date] < CutoffDate)), 0)",
+            "displayFolder": "03 Improvement",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Resolution days",
+            "expression": "AVERAGEX(FILTER(Deviations, Deviations[status] = \"Resolved\"), DATEDIFF(Deviations[discovered_date], Deviations[resolved_date], DAY))",
+            "displayFolder": "03 Improvement",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Engineering open",
+            "expression": "COALESCE(COUNTROWS(FILTER(EngineeringActions, EngineeringActions[status] <> \"Completed\")), 0)",
+            "displayFolder": "04 Follow-up",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Engineering overdue",
+            "expression": "VAR CutoffDate = [Snapshot date] RETURN COALESCE(COUNTROWS(FILTER(EngineeringActions, EngineeringActions[status] <> \"Completed\" && EngineeringActions[due_date] < CutoffDate)), 0)",
+            "displayFolder": "04 Follow-up",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Engineering days late",
+            "expression": "VAR CutoffDate = [Snapshot date] RETURN MAXX(FILTER(EngineeringActions, EngineeringActions[status] <> \"Completed\" && EngineeringActions[due_date] < CutoffDate), DATEDIFF(EngineeringActions[due_date], CutoffDate, DAY))",
+            "displayFolder": "04 Follow-up",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Corrective open",
+            "expression": "COALESCE(COUNTROWS(FILTER(CorrectiveActions, CorrectiveActions[status] <> \"Completed\")), 0)",
+            "displayFolder": "04 Follow-up",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Corrective overdue",
+            "expression": "VAR CutoffDate = [Snapshot date] RETURN COALESCE(COUNTROWS(FILTER(CorrectiveActions, CorrectiveActions[status] <> \"Completed\" && CorrectiveActions[due_date] < CutoffDate)), 0)",
+            "displayFolder": "04 Follow-up",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Corrective days late",
+            "expression": "VAR CutoffDate = [Snapshot date] RETURN MAXX(FILTER(CorrectiveActions, CorrectiveActions[status] <> \"Completed\" && CorrectiveActions[due_date] < CutoffDate), DATEDIFF(CorrectiveActions[due_date], CutoffDate, DAY))",
+            "displayFolder": "04 Follow-up",
+            "formatString": "#,0"
+          },
+          {
+            "name": "All outstanding actions",
+            "expression": "[Engineering open] + [Corrective open]",
+            "displayFolder": "04 Follow-up",
+            "formatString": "#,0"
+          },
+          {
+            "name": "All overdue actions",
+            "expression": "[Engineering overdue] + [Corrective overdue]",
+            "displayFolder": "04 Follow-up",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Corrective completed",
+            "expression": "COALESCE(COUNTROWS(FILTER(CorrectiveActions, CorrectiveActions[status] = \"Completed\")), 0)",
+            "displayFolder": "04 Follow-up",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Corrective completion",
+            "expression": "DIVIDE([Corrective completed], COUNTROWS(CorrectiveActions))",
+            "displayFolder": "04 Follow-up",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Open engineering item",
+            "expression": "IF([Engineering open] > 0, [Engineering open])",
+            "displayFolder": "04 Follow-up",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Open corrective item",
+            "expression": "IF([Corrective open] > 0, [Corrective open])",
+            "displayFolder": "04 Follow-up",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Open deviation item",
+            "expression": "IF([Open deviations] > 0, [Open deviations])",
+            "displayFolder": "04 Follow-up",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Late milestone item",
+            "expression": "IF([Late milestones] > 0, [Late milestones])",
+            "displayFolder": "04 Follow-up",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Milestone progress",
+            "expression": "DIVIDE([Completed milestones], COUNTROWS(Milestones))",
+            "displayFolder": "04 Follow-up",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Project deadlines",
+            "expression": "CALCULATE([Registered projects], USERELATIONSHIP(Projects[planned_end], RoleDates[date]))",
+            "displayFolder": "05 Date cohorts",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Milestones completed in period",
+            "expression": "CALCULATE([Completed milestones], USERELATIONSHIP(Milestones[completion_date], RoleDates[date]))",
+            "displayFolder": "05 Date cohorts",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Discovered in period",
+            "expression": "CALCULATE([Deviation records], USERELATIONSHIP(Deviations[discovered_date], RoleDates[date]))",
+            "displayFolder": "05 Date cohorts",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Open engineering due in period",
+            "expression": "CALCULATE([Engineering open], USERELATIONSHIP(EngineeringActions[due_date], RoleDates[date]))",
+            "displayFolder": "05 Date cohorts",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Open corrective due in period",
+            "expression": "CALCULATE([Corrective open], USERELATIONSHIP(CorrectiveActions[due_date], RoleDates[date]))",
+            "displayFolder": "05 Date cohorts",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "Lines",
+        "columns": [
+          {
+            "name": "line_id",
+            "dataType": "string",
+            "sourceColumn": "line_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "line_name",
+            "dataType": "string",
+            "sourceColumn": "line_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "area",
+            "dataType": "string",
+            "sourceColumn": "area",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Lines",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\lines.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"line_id\", type text}, {\"line_name\", type text}, {\"area\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Equipment",
+        "columns": [
+          {
+            "name": "equipment_id",
+            "dataType": "string",
+            "sourceColumn": "equipment_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "line_id",
+            "dataType": "string",
+            "sourceColumn": "line_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "equipment_name",
+            "dataType": "string",
+            "sourceColumn": "equipment_name",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Equipment",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\equipment.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"equipment_id\", type text}, {\"line_id\", type text}, {\"equipment_name\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Products",
+        "columns": [
+          {
+            "name": "product_id",
+            "dataType": "string",
+            "sourceColumn": "product_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "product_name",
+            "dataType": "string",
+            "sourceColumn": "product_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "format",
+            "dataType": "string",
+            "sourceColumn": "format",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Products",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\products.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"product_id\", type text}, {\"product_name\", type text}, {\"format\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Batches",
+        "columns": [
+          {
+            "name": "batch_id",
+            "dataType": "string",
+            "sourceColumn": "batch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "line_id",
+            "dataType": "string",
+            "sourceColumn": "line_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "equipment_id",
+            "dataType": "string",
+            "sourceColumn": "equipment_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "product_id",
+            "dataType": "string",
+            "sourceColumn": "product_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "production_date",
+            "dataType": "dateTime",
+            "sourceColumn": "production_date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "shift",
+            "dataType": "string",
+            "sourceColumn": "shift",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "shift_start",
+            "dataType": "dateTime",
+            "sourceColumn": "shift_start",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy HH:mm"
+          },
+          {
+            "name": "shift_end",
+            "dataType": "dateTime",
+            "sourceColumn": "shift_end",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy HH:mm"
+          },
+          {
+            "name": "produced_units",
+            "dataType": "int64",
+            "sourceColumn": "produced_units",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "accepted_units",
+            "dataType": "int64",
+            "sourceColumn": "accepted_units",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rejected_units",
+            "dataType": "int64",
+            "sourceColumn": "rejected_units",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "planned_downtime_min",
+            "dataType": "int64",
+            "sourceColumn": "planned_downtime_min",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "unplanned_downtime_min",
+            "dataType": "int64",
+            "sourceColumn": "unplanned_downtime_min",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Batches",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\batches.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"batch_id\", type text}, {\"line_id\", type text}, {\"equipment_id\", type text}, {\"product_id\", type text}, {\"production_date\", type date}, {\"shift\", type text}, {\"shift_start\", type datetime}, {\"shift_end\", type datetime}, {\"produced_units\", Int64.Type}, {\"accepted_units\", Int64.Type}, {\"rejected_units\", Int64.Type}, {\"planned_downtime_min\", Int64.Type}, {\"unplanned_downtime_min\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Defects",
+        "columns": [
+          {
+            "name": "defect_id",
+            "dataType": "string",
+            "sourceColumn": "defect_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "batch_id",
+            "dataType": "string",
+            "sourceColumn": "batch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "category_id",
+            "dataType": "string",
+            "sourceColumn": "category_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "defective_units",
+            "dataType": "int64",
+            "sourceColumn": "defective_units",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Defects",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\defects.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"defect_id\", type text}, {\"batch_id\", type text}, {\"category_id\", type text}, {\"defective_units\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "DefectTypes",
+        "columns": [
+          {
+            "name": "category_id",
+            "dataType": "string",
+            "sourceColumn": "category_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "category_name",
+            "dataType": "string",
+            "sourceColumn": "category_name",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DefectTypes",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\defect_categories.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"category_id\", type text}, {\"category_name\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "IssueTypes",
+        "columns": [
+          {
+            "name": "category_id",
+            "dataType": "string",
+            "sourceColumn": "category_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "category_name",
+            "dataType": "string",
+            "sourceColumn": "category_name",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "IssueTypes",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\defect_categories.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"category_id\", type text}, {\"category_name\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Projects",
+        "columns": [
+          {
+            "name": "project_id",
+            "dataType": "string",
+            "sourceColumn": "project_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "project_name",
+            "dataType": "string",
+            "sourceColumn": "project_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "category",
+            "dataType": "string",
+            "sourceColumn": "category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "owner_id",
+            "dataType": "string",
+            "sourceColumn": "owner_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "planned_start",
+            "dataType": "dateTime",
+            "sourceColumn": "planned_start",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "planned_end",
+            "dataType": "dateTime",
+            "sourceColumn": "planned_end",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "actual_start",
+            "dataType": "dateTime",
+            "sourceColumn": "actual_start",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "actual_end",
+            "dataType": "dateTime",
+            "sourceColumn": "actual_end",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "status",
+            "dataType": "string",
+            "sourceColumn": "status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "assigned_to",
+            "dataType": "string",
+            "sourceColumn": "assigned_to",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Projects",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\projects.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"project_id\", type text}, {\"project_name\", type text}, {\"category\", type text}, {\"owner_id\", type text}, {\"planned_start\", type date}, {\"planned_end\", type date}, {\"actual_start\", type date}, {\"actual_end\", type date}, {\"status\", type text}}, \"en-US\"),",
+                "    Assigned = Table.NestedJoin(Typed, {\"owner_id\"}, ProjectOwners, {\"owner_id\"}, \"Person\", JoinKind.LeftOuter),",
+                "    Named = Table.ExpandTableColumn(Assigned, \"Person\", {\"owner_name\"}, {\"assigned_to\"})",
+                "in",
+                "    Named"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Milestones",
+        "columns": [
+          {
+            "name": "milestone_id",
+            "dataType": "string",
+            "sourceColumn": "milestone_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "project_id",
+            "dataType": "string",
+            "sourceColumn": "project_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "milestone_name",
+            "dataType": "string",
+            "sourceColumn": "milestone_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "due_date",
+            "dataType": "dateTime",
+            "sourceColumn": "due_date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "completion_date",
+            "dataType": "dateTime",
+            "sourceColumn": "completion_date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "status",
+            "dataType": "string",
+            "sourceColumn": "status",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Milestones",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\milestones.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"milestone_id\", type text}, {\"project_id\", type text}, {\"milestone_name\", type text}, {\"due_date\", type date}, {\"completion_date\", type date}, {\"status\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dependencies",
+        "columns": [
+          {
+            "name": "dependency_id",
+            "dataType": "string",
+            "sourceColumn": "dependency_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "project_id",
+            "dataType": "string",
+            "sourceColumn": "project_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "depends_on_project_id",
+            "dataType": "string",
+            "sourceColumn": "depends_on_project_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "prerequisite",
+            "dataType": "string",
+            "sourceColumn": "prerequisite",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "prerequisite_status",
+            "dataType": "string",
+            "sourceColumn": "prerequisite_status",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dependencies",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\dependencies.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"dependency_id\", type text}, {\"project_id\", type text}, {\"depends_on_project_id\", type text}}, \"en-US\"),",
+                "    Links = Table.NestedJoin(Typed, {\"depends_on_project_id\"}, Projects, {\"project_id\"}, \"Prior\", JoinKind.LeftOuter),",
+                "    Expanded = Table.ExpandTableColumn(Links, \"Prior\", {\"project_name\", \"status\"}, {\"prerequisite\", \"prerequisite_status\"})",
+                "in",
+                "    Expanded"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Deviations",
+        "columns": [
+          {
+            "name": "deviation_id",
+            "dataType": "string",
+            "sourceColumn": "deviation_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "batch_id",
+            "dataType": "string",
+            "sourceColumn": "batch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "category_id",
+            "dataType": "string",
+            "sourceColumn": "category_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "description",
+            "dataType": "string",
+            "sourceColumn": "description",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "severity",
+            "dataType": "string",
+            "sourceColumn": "severity",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "discovered_date",
+            "dataType": "dateTime",
+            "sourceColumn": "discovered_date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "due_date",
+            "dataType": "dateTime",
+            "sourceColumn": "due_date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "resolved_date",
+            "dataType": "dateTime",
+            "sourceColumn": "resolved_date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "status",
+            "dataType": "string",
+            "sourceColumn": "status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "owner_id",
+            "dataType": "string",
+            "sourceColumn": "owner_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "repeat_issue",
+            "dataType": "int64",
+            "sourceColumn": "repeat_issue",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "assigned_to",
+            "dataType": "string",
+            "sourceColumn": "assigned_to",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Deviations",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\deviations.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"deviation_id\", type text}, {\"batch_id\", type text}, {\"category_id\", type text}, {\"description\", type text}, {\"severity\", type text}, {\"discovered_date\", type date}, {\"due_date\", type date}, {\"resolved_date\", type date}, {\"status\", type text}, {\"owner_id\", type text}, {\"repeat_issue\", Int64.Type}}, \"en-US\"),",
+                "    Assigned = Table.NestedJoin(Typed, {\"owner_id\"}, IssueOwners, {\"owner_id\"}, \"Person\", JoinKind.LeftOuter),",
+                "    Named = Table.ExpandTableColumn(Assigned, \"Person\", {\"owner_name\"}, {\"assigned_to\"})",
+                "in",
+                "    Named"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "ProjectOwners",
+        "columns": [
+          {
+            "name": "owner_id",
+            "dataType": "string",
+            "sourceColumn": "owner_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "owner_name",
+            "dataType": "string",
+            "sourceColumn": "owner_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "team",
+            "dataType": "string",
+            "sourceColumn": "team",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "ProjectOwners",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\owners.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"owner_id\", type text}, {\"owner_name\", type text}, {\"team\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "IssueOwners",
+        "columns": [
+          {
+            "name": "owner_id",
+            "dataType": "string",
+            "sourceColumn": "owner_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "owner_name",
+            "dataType": "string",
+            "sourceColumn": "owner_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "team",
+            "dataType": "string",
+            "sourceColumn": "team",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "IssueOwners",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\owners.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"owner_id\", type text}, {\"owner_name\", type text}, {\"team\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "ActionOwners",
+        "columns": [
+          {
+            "name": "owner_id",
+            "dataType": "string",
+            "sourceColumn": "owner_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "owner_name",
+            "dataType": "string",
+            "sourceColumn": "owner_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "team",
+            "dataType": "string",
+            "sourceColumn": "team",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "ActionOwners",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\owners.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(Clean, {{\"owner_id\", type text}, {\"owner_name\", type text}, {\"team\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "EngineeringActions",
+        "columns": [
+          {
+            "name": "action_id",
+            "dataType": "string",
+            "sourceColumn": "action_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "project_id",
+            "dataType": "string",
+            "sourceColumn": "project_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "action_type",
+            "dataType": "string",
+            "sourceColumn": "action_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "description",
+            "dataType": "string",
+            "sourceColumn": "description",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "owner_id",
+            "dataType": "string",
+            "sourceColumn": "owner_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "created_date",
+            "dataType": "dateTime",
+            "sourceColumn": "created_date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "due_date",
+            "dataType": "dateTime",
+            "sourceColumn": "due_date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "completion_date",
+            "dataType": "dateTime",
+            "sourceColumn": "completion_date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "status",
+            "dataType": "string",
+            "sourceColumn": "status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "assigned_to",
+            "dataType": "string",
+            "sourceColumn": "assigned_to",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "EngineeringActions",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Typed = Table.SelectRows(ActionRows, each [action_type] = \"Engineering\"),",
+                "    Assigned = Table.NestedJoin(Typed, {\"owner_id\"}, ActionOwners, {\"owner_id\"}, \"Person\", JoinKind.LeftOuter),",
+                "    Named = Table.ExpandTableColumn(Assigned, \"Person\", {\"owner_name\"}, {\"assigned_to\"})",
+                "in",
+                "    Named"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "CorrectiveActions",
+        "columns": [
+          {
+            "name": "action_id",
+            "dataType": "string",
+            "sourceColumn": "action_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "deviation_id",
+            "dataType": "string",
+            "sourceColumn": "deviation_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "action_type",
+            "dataType": "string",
+            "sourceColumn": "action_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "description",
+            "dataType": "string",
+            "sourceColumn": "description",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "owner_id",
+            "dataType": "string",
+            "sourceColumn": "owner_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "created_date",
+            "dataType": "dateTime",
+            "sourceColumn": "created_date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "due_date",
+            "dataType": "dateTime",
+            "sourceColumn": "due_date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "completion_date",
+            "dataType": "dateTime",
+            "sourceColumn": "completion_date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "status",
+            "dataType": "string",
+            "sourceColumn": "status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "assigned_to",
+            "dataType": "string",
+            "sourceColumn": "assigned_to",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "CorrectiveActions",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Typed = Table.SelectRows(ActionRows, each [action_type] = \"Corrective\"),",
+                "    Assigned = Table.NestedJoin(Typed, {\"owner_id\"}, ActionOwners, {\"owner_id\"}, \"Person\", JoinKind.LeftOuter),",
+                "    Named = Table.ExpandTableColumn(Assigned, \"Person\", {\"owner_name\"}, {\"assigned_to\"})",
+                "in",
+                "    Named"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "45b44ce1-7dba-52a2-99b7-3f802e006953",
+        "fromTable": "Batches",
+        "fromColumn": "line_id",
+        "toTable": "Lines",
+        "toColumn": "line_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "feb636e9-5113-55e0-94df-184e49c52180",
+        "fromTable": "Batches",
+        "fromColumn": "product_id",
+        "toTable": "Products",
+        "toColumn": "product_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "3b71ed9c-c274-56a5-9ca3-ffb892688209",
+        "fromTable": "Batches",
+        "fromColumn": "equipment_id",
+        "toTable": "Equipment",
+        "toColumn": "equipment_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "66c51a42-7d7c-58fb-95df-0c976c4602a6",
+        "fromTable": "Batches",
+        "fromColumn": "production_date",
+        "toTable": "Calendar",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "033c585f-f520-58ca-b899-6952f9c9d62a",
+        "fromTable": "Defects",
+        "fromColumn": "batch_id",
+        "toTable": "Batches",
+        "toColumn": "batch_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "5af98c8b-cb51-54c8-b4b2-26e587222ba6",
+        "fromTable": "Defects",
+        "fromColumn": "category_id",
+        "toTable": "DefectTypes",
+        "toColumn": "category_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "87cd9da4-ef9c-5e34-86c5-be9d4f50ce40",
+        "fromTable": "Deviations",
+        "fromColumn": "batch_id",
+        "toTable": "Batches",
+        "toColumn": "batch_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "b6f98d65-a291-5395-b6ba-f2b6f71b9e89",
+        "fromTable": "Deviations",
+        "fromColumn": "category_id",
+        "toTable": "IssueTypes",
+        "toColumn": "category_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "4bdc3f43-65a1-5394-a1a0-84228d1a3869",
+        "fromTable": "Dependencies",
+        "fromColumn": "project_id",
+        "toTable": "Projects",
+        "toColumn": "project_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "e861979a-68b4-5941-b809-483e8582300d",
+        "fromTable": "EngineeringActions",
+        "fromColumn": "project_id",
+        "toTable": "Projects",
+        "toColumn": "project_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "2bebe8ef-5f71-5c2a-a1ea-a205de7ebeb5",
+        "fromTable": "Milestones",
+        "fromColumn": "project_id",
+        "toTable": "Projects",
+        "toColumn": "project_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "269710b6-e176-5397-9cfd-f7facc1eb021",
+        "fromTable": "CorrectiveActions",
+        "fromColumn": "deviation_id",
+        "toTable": "Deviations",
+        "toColumn": "deviation_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "a6632570-7744-5c52-b5dc-deb55de416f1",
+        "fromTable": "EngineeringActions",
+        "fromColumn": "owner_id",
+        "toTable": "ActionOwners",
+        "toColumn": "owner_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "c5f16256-5ef5-517d-852c-2cd79de3b733",
+        "fromTable": "CorrectiveActions",
+        "fromColumn": "owner_id",
+        "toTable": "ActionOwners",
+        "toColumn": "owner_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "19093512-7953-5b6d-bbb7-73a16ded0eef",
+        "fromTable": "Projects",
+        "fromColumn": "owner_id",
+        "toTable": "ProjectOwners",
+        "toColumn": "owner_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "136d4549-4a65-5b75-87eb-850d06f592e1",
+        "fromTable": "Deviations",
+        "fromColumn": "owner_id",
+        "toTable": "IssueOwners",
+        "toColumn": "owner_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "6267f00e-99f8-5577-80aa-6457bb3369e9",
+        "fromTable": "Projects",
+        "fromColumn": "planned_start",
+        "toTable": "RoleDates",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "105f9a51-2a49-5098-9b88-fc096abfd853",
+        "fromTable": "Projects",
+        "fromColumn": "planned_end",
+        "toTable": "RoleDates",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "16fb9c39-1393-5f23-9dab-0f424f94eaa8",
+        "fromTable": "Projects",
+        "fromColumn": "actual_start",
+        "toTable": "RoleDates",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "37b09900-f8a7-525e-b24a-e47a047135b6",
+        "fromTable": "Projects",
+        "fromColumn": "actual_end",
+        "toTable": "RoleDates",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "697ce44e-3869-597a-b33e-47ad30d92086",
+        "fromTable": "Milestones",
+        "fromColumn": "due_date",
+        "toTable": "RoleDates",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "38b43a01-3910-58c2-87c8-1de32cae5626",
+        "fromTable": "Milestones",
+        "fromColumn": "completion_date",
+        "toTable": "RoleDates",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "f76e8673-b821-52ad-9534-f82bf0ac0c32",
+        "fromTable": "Deviations",
+        "fromColumn": "due_date",
+        "toTable": "RoleDates",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "a4e9439f-ca65-5e8a-8d6f-f8ca6766c460",
+        "fromTable": "Deviations",
+        "fromColumn": "discovered_date",
+        "toTable": "RoleDates",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "a48125d1-e4ad-5640-945a-4932ea66b1e8",
+        "fromTable": "Deviations",
+        "fromColumn": "resolved_date",
+        "toTable": "RoleDates",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "3ad61f43-495d-5186-9ffc-81af2b87fb51",
+        "fromTable": "EngineeringActions",
+        "fromColumn": "due_date",
+        "toTable": "RoleDates",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "79429f7e-8407-5f59-a05e-143a265a76cb",
+        "fromTable": "EngineeringActions",
+        "fromColumn": "completion_date",
+        "toTable": "RoleDates",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "6276e353-210a-588e-be60-771d590b9eab",
+        "fromTable": "EngineeringActions",
+        "fromColumn": "created_date",
+        "toTable": "RoleDates",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "4c9d05aa-0153-568d-bf1c-5123f6235a64",
+        "fromTable": "CorrectiveActions",
+        "fromColumn": "due_date",
+        "toTable": "RoleDates",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "a31645a9-9d16-51aa-846c-f0d41f850ff4",
+        "fromTable": "CorrectiveActions",
+        "fromColumn": "completion_date",
+        "toTable": "RoleDates",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      },
+      {
+        "name": "4c99c83b-0928-59b0-9221-a1614e99774b",
+        "fromTable": "CorrectiveActions",
+        "fromColumn": "created_date",
+        "toTable": "RoleDates",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": false
+      }
+    ],
+    "expressions": [
+      {
+        "name": "ExportFolder",
+        "kind": "m",
+        "expression": "\"C:\\PEI\\data\\exports\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+      },
+      {
+        "name": "ActionRows",
+        "kind": "m",
+        "expression": [
+          "let",
+          "    Raw = Csv.Document(File.Contents(ExportFolder & \"\\actions.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+          "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+          "    Clean = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+          "    Typed = Table.TransformColumnTypes(Clean, {{\"action_id\", type text}, {\"project_id\", type text}, {\"deviation_id\", type text}, {\"action_type\", type text}, {\"description\", type text}, {\"owner_id\", type text}, {\"created_date\", type date}, {\"due_date\", type date}, {\"completion_date\", type date}, {\"status\", type text}}, \"en-US\")",
+          "in",
+          "    Typed"
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}

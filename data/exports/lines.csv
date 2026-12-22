@@ -1,0 +1,5 @@
+line_id,line_name,area
+L01,Packaging line 1,Primary
+L02,Packaging line 2,Primary
+L03,Packaging line 3,Secondary
+L04,Packaging line 4,Secondary

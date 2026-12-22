@@ -1,0 +1,9 @@
+table,source_row,record_id,code,column,detail
+batches,1907,BAD-NUM,INVALID_RANGE,accepted_units,Expected nonnegative 32-bit integer.
+batches,1908,BAD-TIME,INVALID_TIMESTAMP,shift_end,Expected datetime.
+batches,1909,BAD-SHIFT,INVALID_CATEGORY,shift,Value is outside allowed categories.
+batches,1906,B000001,DUPLICATE_ID,batch_id,First structurally valid occurrence retained.
+defects,9521,,MISSING_REQUIRED,defect_id,Required field is empty.
+defects,9522,BAD-FK,BROKEN_REFERENCE,batch_id,Not in accepted batches records.
+defects,9523,BAD-CHILD,BROKEN_REFERENCE,batch_id,Not in accepted batches records.
+actions,147,BAD-PARENT,BROKEN_REFERENCE,deviation_id,Not in accepted deviations records.

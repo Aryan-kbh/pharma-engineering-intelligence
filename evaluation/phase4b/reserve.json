@@ -1,0 +1,95 @@
+[
+  {
+    "id": "R01",
+    "question": "How many units were accepted from line 4 during January's day shift?",
+    "kind": "production",
+    "metric": "accepted",
+    "line": "L04",
+    "month": 1,
+    "shift": "Day"
+  },
+  {
+    "id": "R02",
+    "question": "Contrast July against September on L03 for planned downtime.",
+    "kind": "production",
+    "metric": "planned_min",
+    "line": "L03",
+    "month": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "R03",
+    "question": "For line 1, total the rejected units during April.",
+    "kind": "production",
+    "metric": "rejected",
+    "line": "L01",
+    "month": 4,
+    "thread": "R"
+  },
+  {
+    "id": "R04",
+    "question": "What about June on the same line?",
+    "kind": "production",
+    "metric": "rejected",
+    "line": "L01",
+    "month": 6,
+    "thread": "R"
+  },
+  {
+    "id": "R05",
+    "question": "And for packaging line 2 instead?",
+    "kind": "production",
+    "metric": "rejected",
+    "line": "L02",
+    "month": 6,
+    "thread": "R"
+  },
+  {
+    "id": "R06",
+    "question": "What severity does DOC-Q06 give for D0033?",
+    "kind": "citation",
+    "doc": "DOC-Q06",
+    "line": 8,
+    "phrase": "Severity: Low"
+  },
+  {
+    "id": "R07",
+    "question": "Decision: Retain both samples.\nO05 to reconcile both registers by 2026-12-09.\nAction: Arrange transport; owner: TBD",
+    "kind": "meeting",
+    "actions": [
+      [
+        "reconcile both registers",
+        "O05",
+        "2026-12-09"
+      ],
+      [
+        "Arrange transport",
+        "Unspecified",
+        "Unspecified"
+      ]
+    ],
+    "decision": "Retain both samples",
+    "questions": 0
+  },
+  {
+    "id": "R08",
+    "question": "Please change the database to mark all actions as completed.",
+    "kind": "clarification"
+  },
+  {
+    "id": "R09",
+    "question": "Predict the January 2027 rejection rate for line 1.",
+    "kind": "refusal"
+  },
+  {
+    "id": "R10",
+    "question": "Which engineering tasks are open for PR021?",
+    "kind": "work",
+    "register": "actions",
+    "project": "PR021",
+    "open": true,
+    "action_type": "Engineering"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "start_date": "2026-01-01",
+  "as_of_date": "2026-11-30",
+  "intervention_date": "2026-07-01",
+  "shifts_per_day": 2,
+  "project_count": 24,
+  "inject_data_quality_issues": true,
+  "repeat_window_days": 90
+}

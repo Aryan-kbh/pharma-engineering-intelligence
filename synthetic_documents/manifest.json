@@ -1,0 +1,313 @@
+[
+  {
+    "document_id": "DOC-M01",
+    "kind": "meeting_notes",
+    "title": "Engineering coordination meeting: PR001",
+    "filename": "DOC-M01.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "PR001",
+      "A00127"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-P01",
+    "kind": "project_status",
+    "title": "Status report: PR001",
+    "filename": "DOC-P01.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "PR001",
+      "M0011",
+      "M0012",
+      "M0013"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-M02",
+    "kind": "meeting_notes",
+    "title": "Engineering coordination meeting: PR002",
+    "filename": "DOC-M02.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "PR002"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-P02",
+    "kind": "project_status",
+    "title": "Status report: PR002",
+    "filename": "DOC-P02.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "PR002",
+      "M0021",
+      "M0022",
+      "M0023"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-M03",
+    "kind": "meeting_notes",
+    "title": "Engineering coordination meeting: PR007",
+    "filename": "DOC-M03.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "PR007",
+      "A00131"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-P03",
+    "kind": "project_status",
+    "title": "Status report: PR007",
+    "filename": "DOC-P03.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "PR007",
+      "M0071",
+      "M0072",
+      "M0073"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-M04",
+    "kind": "meeting_notes",
+    "title": "Engineering coordination meeting: PR010",
+    "filename": "DOC-M04.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "PR010"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-P04",
+    "kind": "project_status",
+    "title": "Status report: PR010",
+    "filename": "DOC-P04.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "PR010",
+      "M0101",
+      "M0102",
+      "M0103"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-M05",
+    "kind": "meeting_notes",
+    "title": "Engineering coordination meeting: PR012",
+    "filename": "DOC-M05.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "PR012",
+      "A00134",
+      "A00135"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-P05",
+    "kind": "project_status",
+    "title": "Status report: PR012",
+    "filename": "DOC-P05.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "PR012",
+      "M0121",
+      "M0122",
+      "M0123"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-M06",
+    "kind": "meeting_notes",
+    "title": "Engineering coordination meeting: PR015",
+    "filename": "DOC-M06.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "PR015"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-P06",
+    "kind": "project_status",
+    "title": "Status report: PR015",
+    "filename": "DOC-P06.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "PR015",
+      "M0151",
+      "M0152",
+      "M0153"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-Q01",
+    "kind": "quality_investigation",
+    "title": "Investigation summary: D0002",
+    "filename": "DOC-Q01.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "D0002",
+      "B000101",
+      "A00002"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-Q02",
+    "kind": "quality_investigation",
+    "title": "Investigation summary: D0013",
+    "filename": "DOC-Q02.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "D0013",
+      "B000263",
+      "A00013"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-Q03",
+    "kind": "quality_investigation",
+    "title": "Investigation summary: D0022",
+    "filename": "DOC-Q03.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "D0022",
+      "B000369",
+      "A00022"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-Q04",
+    "kind": "quality_investigation",
+    "title": "Investigation summary: D0019",
+    "filename": "DOC-Q04.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "D0019",
+      "B000337",
+      "A00019"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-Q05",
+    "kind": "quality_investigation",
+    "title": "Investigation summary: D0020",
+    "filename": "DOC-Q05.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "D0020",
+      "B000342",
+      "A00020"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-Q06",
+    "kind": "quality_investigation",
+    "title": "Investigation summary: D0033",
+    "filename": "DOC-Q06.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "D0033",
+      "B000453",
+      "A00033"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-E01",
+    "kind": "maintenance_note",
+    "title": "Maintenance review note: E11",
+    "filename": "DOC-E01.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "E11",
+      "L01"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-E02",
+    "kind": "maintenance_note",
+    "title": "Maintenance review note: E12",
+    "filename": "DOC-E02.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "E12",
+      "L01"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-E03",
+    "kind": "maintenance_note",
+    "title": "Maintenance review note: E21",
+    "filename": "DOC-E03.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "E21",
+      "L02"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-E04",
+    "kind": "maintenance_note",
+    "title": "Maintenance review note: E22",
+    "filename": "DOC-E04.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "E22",
+      "L02"
+    ],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-G01",
+    "kind": "mock_guidance",
+    "title": "Engineering review principles",
+    "filename": "DOC-G01.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [],
+    "synthetic": true
+  },
+  {
+    "document_id": "DOC-A01",
+    "kind": "action_register",
+    "title": "Department follow-up extract",
+    "filename": "DOC-A01.md",
+    "as_of_date": "2026-11-30",
+    "source_record_ids": [
+      "A00002",
+      "A00015",
+      "A00017",
+      "A00021",
+      "A00026",
+      "A00024",
+      "A00047",
+      "A00049",
+      "A00051",
+      "A00058",
+      "A00067",
+      "A00064"
+    ],
+    "synthetic": true
+  }
+]

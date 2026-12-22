@@ -1,0 +1,399 @@
+../../release_venv/bin/python -m evaluation.run
+[
+  {
+    "id": "Q1",
+    "type": "original",
+    "status": "pass"
+  },
+  {
+    "id": "Q2",
+    "type": "original",
+    "status": "pass"
+  },
+  {
+    "id": "Q3",
+    "type": "original",
+    "status": "pass"
+  },
+  {
+    "id": "Q4",
+    "type": "original",
+    "status": "pass"
+  },
+  {
+    "id": "Q5",
+    "type": "original",
+    "status": "pass"
+  },
+  {
+    "id": "N01",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N02",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N03",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N04",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N05",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N06",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N07",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N08",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N09",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N10",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N11",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N12",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N13",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N14",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N15",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N16",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N17",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N18",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N19",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N20",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N21",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N22",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N23",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N24",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N25",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N26",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N27",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N28",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N29",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N30",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N31",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N32",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N33",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N34",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N35",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N36",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N37",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "N38",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "K01",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "K02",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "K03",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "K04",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "K05",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "K06",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "K07",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "K08",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "K09",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "K10",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "K11",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "K12",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "K13",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "K14",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "K15",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "K16",
+    "type": "search",
+    "status": "pass"
+  },
+  {
+    "id": "S01",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "S02",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "S03",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "S04",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "S05",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "S06",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "S07",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "S08",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "S09",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "S10",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "S11",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "S12",
+    "type": "ask",
+    "status": "pass"
+  },
+  {
+    "id": "M01",
+    "type": "meeting",
+    "status": "pass"
+  },
+  {
+    "id": "M02",
+    "type": "meeting",
+    "status": "pass"
+  },
+  {
+    "id": "M03",
+    "type": "meeting",
+    "status": "pass"
+  },
+  {
+    "id": "M04",
+    "type": "meeting",
+    "status": "pass"
+  },
+  {
+    "id": "M05",
+    "type": "meeting",
+    "status": "pass"
+  },
+  {
+    "id": "M06",
+    "type": "meeting",
+    "status": "pass"
+  },
+  {
+    "id": "M07",
+    "type": "meeting",
+    "status": "pass"
+  },
+  {
+    "id": "M08",
+    "type": "meeting",
+    "status": "pass"
+  }
+]
+EXIT=0

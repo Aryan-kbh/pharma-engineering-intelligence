@@ -1,0 +1,3 @@
+python -m evaluation.phase5a.run main
+main 53 / 53
+EXIT=0

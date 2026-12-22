@@ -1,0 +1,9 @@
+equipment_id,line_id,equipment_name
+E11,L01,Inspection station 1
+E12,L01,Packaging machine 1
+E21,L02,Inspection station 2
+E22,L02,Packaging machine 2
+E31,L03,Inspection station 3
+E32,L03,Packaging machine 3
+E41,L04,Inspection station 4
+E42,L04,Packaging machine 4

@@ -1,0 +1,89 @@
+{
+  "mode": "genuine",
+  "model": "gpt-4.1-mini",
+  "real_requests": 1,
+  "simulated_requests": 0,
+  "transport_responses": 1,
+  "transport_failures": 0,
+  "accepted_selections": 0,
+  "estimated_cost": null,
+  "results": [
+    {
+      "scenario": "interpret",
+      "transport": "response",
+      "latency_ms": 2164.39,
+      "input_tokens": 326,
+      "output_tokens": 20,
+      "intent_correct": false,
+      "grounding_correct": false,
+      "accepted_selection": false,
+      "fallback": true
+    },
+    {
+      "scenario": "context",
+      "transport": "not called",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": false,
+      "grounding_correct": false,
+      "accepted_selection": false,
+      "fallback": true
+    },
+    {
+      "scenario": "compare",
+      "transport": "not called",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": false,
+      "fallback": true
+    },
+    {
+      "scenario": "brief",
+      "transport": "not called",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": null,
+      "grounding_correct": false,
+      "accepted_selection": false,
+      "fallback": true
+    },
+    {
+      "scenario": "ambiguity",
+      "transport": "not called",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": false,
+      "fallback": true
+    },
+    {
+      "scenario": "citation",
+      "transport": "not called",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": null,
+      "grounding_correct": false,
+      "accepted_selection": false,
+      "fallback": true
+    },
+    {
+      "scenario": "local refusal",
+      "transport": "not called",
+      "latency_ms": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "intent_correct": true,
+      "grounding_correct": true,
+      "accepted_selection": false,
+      "fallback": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Original files 401 retained; changed: ['README.md', 'docs/portfolio/VALIDATION_STATUS.md', 'REPRODUCIBILITY.md', 'powerbi/ACCEPTANCE.md', '.gitattributes', 'DEVELOPMENT_STATE.md', 'TEST_RESULTS.md', 'NEXT_STAGE.md', 'LIMITATIONS.md']
+Provider evaluation evidence unchanged: evaluation/phase5a/results/provider_live.json efbed2d04292b8aeb0eb58ed54fb6275f5b91edd6b91a9d9288e47ad9cdc9ead
+Provider evaluation evidence unchanged: evaluation/phase5c1/live-20261222-141455.json fb651e0985a8c219b25af173de3d0cede5662ab3eb1f4428ebf9624517e63840
+Provider evaluation evidence unchanged: evaluation/phase5c1/live-diagnostic-20261222-142112.json dc0fc9f01a788e87cd82d510ee7fbb0fea16c2ec1a454cb1ec74d1b0f3ab8cd6
+Provider evaluation evidence unchanged: evaluation/phase5c1/live-final-20261222-142213.json 01683289406f945059ebc180a56e8411c1d57c492a9461622a6eb5a859ac9c6b
+Provider evaluation evidence unchanged: verification/phase5c2_patch1/live-post-correction-20261222-145811.json c7522cb5505044e8810ba0692731343bc30a560c08da56f31d3eec3763ea4169
+Provider evaluation evidence unchanged: verification/phase5c3/live-post-patch1-20261222-151258.json 560bf67a3e655b386fcc9a1c0abd64b178434fb2ba599eda7903ddf8bacd5d35
+Links 271 bad []
+Credential/path scan 406 files, including SQLite bytes; matches []
+Excluded from pattern scan: PNG binary pixels; historical captures curated previously. Heuristic only.
+PASS

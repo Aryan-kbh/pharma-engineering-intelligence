@@ -1,0 +1,7 @@
+Synthetic packaging review
+Discussion: Seal defects recurred on L02. The team needs comparable samples.
+Decision: Compare the two inspection stations before changing the review plan.
+Action: Check the L02 sampling log; Owner: Engineer B; Due: 2026-12-03
+Maya will coordinate the evidence review by Friday.
+Action: Confirm availability of a second reviewer.
+Open question: Which shift should provide the comparison sample?

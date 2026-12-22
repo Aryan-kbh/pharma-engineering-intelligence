@@ -1,0 +1,11 @@
+# The frozen snapshot and portable report are byte-verified, including line endings.
+data/** -text
+sql/** -text
+synthetic_documents/** -text
+reports/** -text
+powerbi/** -text
+evaluation/phase5c1/*.json -text
+
+# Preserve all owner-provided verification JSON bytes on checkout.
+verification/phase5c2_patch1/*.json -text
+verification/phase5c3/*.json -text

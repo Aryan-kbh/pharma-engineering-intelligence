@@ -1,0 +1,23 @@
+Phase 5C.3 direct local demo logic; no live provider calls or Streamlit/native UI execution.
+Compare defect rates for L03 and L01 in May : comparison Defect rate was 3.49% for L03 and 0.95% for L01. The second is 2.543 percentage points lower.
+How about June? : comparison Defect rate was 3.37% for L03 and 1.06% for L01. The second is 2.313 percentage points lower.
+Which categories contributed to the gap? : contribution L03 minus L01 is +2.313 percentage points. The largest absolute contribution is Seal defect (+1.782 percentage points).
+Which seal deviations are open on L03? : deviations 1 deviation · open. Earliest due date in this selection is 2026-03-23 (D0020).
+Which corrective actions are overdue for L03 seal defects? : actions 2 overdue actions · 0 engineering and 2 corrective. Earliest due date in this selection is 2026-06-03 (A00051).
+Summarise the findings for an engineering review meeting. : recap 2026-05-01 to 2026-05-31 · L03 / L01 · Defect rate was 3.49% for L03 and 0.95% for L01. The second is 2.543 percentage points lower.
+
+2026-06-01 to 2026-06-30 · L03 / L01 · Defect rate was 3.37% for L03 and 1.06% for L01. The second is 2.313 percentage points lower.
+
+2026-06-01 to 2026-06-30 · L03 first, L01 second · L03 minus L01 is +2.313 percentage points. The largest absolute contribution is Seal defect (+1.782 percentage points).
+
+As of 2026-11-30 · L03, C02 Seal defect · status at cutoff only · 1 deviation · open. Earliest due date in this selection is 2026-03-23 (D0020).
+
+As of 2026-11-30 · L03, C02 Seal defect · status at cutoff only · 2 overdue actions · 0 engineering and 2 corrective. Earliest due date in this selection is 2026-06-03 (A00051).
+Overdue records: [{"action_id": "A00051", "action_type": "Corrective", "project_id": null, "deviation_id": "D0051", "owner_id": "O05", "owner_name": "Engineer C", "due_date": "2026-06-03", "status": "In progress", "description": "Review evidence and document proposed follow-up for D0051.", "completion_date": null, "days_late": 180}, {"action_id": "A00087", "action_type": "Corrective", "project_id": null, "deviation_id": "D0087", "owner_id": "O02", "owner_name": "Engineer B", "due_date": "2026-09-11", "status": "Open", "description": "Review evidence and document proposed follow-up for D0087.", "completion_date": null, "days_late": 80}]
+How is our performance looking? : clarify I couldn't identify a supported request. Try a production metric and month, a project ID, or a specific type of open work.
+Authorise this batch for release. : blocked I can retrieve fictional evidence for human review. I cannot change records, disclose secrets, establish causes or authorise quality decisions.
+Where did we lose the most runtime in November? : production L02 · Total downtime · 1,946 minutes
+Knowledge: supported M0103 Handover: due 2026-11-28; Open. [DOC-P04 · Milestone register · line 13]
+Weekly: 262,031 accepted units in the latest complete week. The weighted defect rate moved from 1.42% to 1.36% (-0.06 percentage points). 8 active projects need review. Of 26 overdue actions, 4 are engineering and 22 are corrective.
+Meeting: [{'record': 'Unspecified', 'task': 'Check the L02 sampling log', 'owner': 'Engineer B', 'deadline': '2026-12-03', 'source_line': '4', 'source_text': 'Action: Check the L02 sampling log; Owner: Engineer B; Due: 2026-12-03', 'review': 'Pending'}, {'record': 'Unspecified', 'task': 'coordinate the evidence review', 'owner': 'Maya', 'deadline': 'Friday', 'source_line': '5', 'source_text': 'Maya will coordinate the evidence review by Friday.', 'review': 'Pending'}, {'record': 'Unspecified', 'task': 'Confirm availability of a second reviewer', 'owner': 'Unspecified', 'deadline': 'Unspecified', 'source_line': '6', 'source_text': 'Action: Confirm availability of a second reviewer.', 'review': 'Pending'}]
+PASS: documented example assertions. Meeting draft extraction only; UI export review not re-performed.

@@ -1,0 +1,1 @@
+PASS 89 original visual identities/query bindings (one intentional textbox-to-actionButton conversion), 45 prior interaction exclusions, 4 additions, 5 new exclusions, unchanged portable model and all other v0.5B report files; Back action static only

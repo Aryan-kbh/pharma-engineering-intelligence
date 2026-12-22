@@ -1,0 +1,999 @@
+{
+  "synthetic": true,
+  "as_of": "2026-11-30",
+  "start": "2026-01-01",
+  "period": "2026-11-23 to 2026-11-29",
+  "previous_period": "2026-11-16 to 2026-11-22",
+  "summary": "262,031 accepted units in the latest complete week. The weighted defect rate moved from 1.42% to 1.36% (-0.06 percentage points). 8 active projects need review. Of 26 overdue actions, 4 are engineering and 22 are corrective.",
+  "week": {
+    "segment": "All",
+    "batches": 40,
+    "produced": 266325,
+    "accepted": 262031,
+    "rejected": 4294,
+    "defective": 3617,
+    "defect_rate": 0.013581150849525955,
+    "rejection_rate": 0.01612315779592603,
+    "planned_min": 937,
+    "unplanned_min": 834,
+    "downtime_min": 1771
+  },
+  "prior_week": {
+    "segment": "All",
+    "batches": 40,
+    "produced": 269248,
+    "accepted": 264818,
+    "rejected": 4430,
+    "defective": 3830,
+    "defect_rate": 0.014224803898264797,
+    "rejection_rate": 0.01645323270739244,
+    "planned_min": 1007,
+    "unplanned_min": 736,
+    "downtime_min": 1743
+  },
+  "weekly_lines": [
+    {
+      "segment": "L01",
+      "batches": 10,
+      "produced": 68560,
+      "accepted": 67780,
+      "rejected": 780,
+      "defective": 620,
+      "defect_rate": 0.009043173862310384,
+      "rejection_rate": 0.011376896149358226,
+      "planned_min": 268,
+      "unplanned_min": 124,
+      "downtime_min": 392,
+      "previous_rate": 0.00967063976132038,
+      "change_pp": -0.06274658990099956
+    },
+    {
+      "segment": "L02",
+      "batches": 10,
+      "produced": 66482,
+      "accepted": 65214,
+      "rejected": 1268,
+      "defective": 1124,
+      "defect_rate": 0.01690683192443067,
+      "rejection_rate": 0.019072831743930686,
+      "planned_min": 225,
+      "unplanned_min": 233,
+      "downtime_min": 458,
+      "previous_rate": 0.01722485126067043,
+      "change_pp": -0.03180193362397575
+    },
+    {
+      "segment": "L03",
+      "batches": 10,
+      "produced": 65661,
+      "accepted": 64439,
+      "rejected": 1222,
+      "defective": 1031,
+      "defect_rate": 0.01570186259727997,
+      "rejection_rate": 0.018610743059045705,
+      "planned_min": 231,
+      "unplanned_min": 239,
+      "downtime_min": 470,
+      "previous_rate": 0.01544412902466648,
+      "change_pp": 0.02577335726134892
+    },
+    {
+      "segment": "L04",
+      "batches": 10,
+      "produced": 65622,
+      "accepted": 64598,
+      "rejected": 1024,
+      "defective": 842,
+      "defect_rate": 0.012831062753344915,
+      "rejection_rate": 0.015604522873426594,
+      "planned_min": 213,
+      "unplanned_min": 238,
+      "downtime_min": 451,
+      "previous_rate": 0.014666449385935023,
+      "change_pp": -0.18353866325901083
+    }
+  ],
+  "change_pp": -0.0643653048738842,
+  "trend": "L04 had the largest absolute movement (-0.18 percentage points). The comparison is descriptive. No significance test was applied.",
+  "repeat_window": 90,
+  "recurrence": [
+    {
+      "line_id": "L02",
+      "category_id": "C02",
+      "category_name": "Seal defect",
+      "recurring_deviations": 15,
+      "records": "D0010, D0017, D0024, D0029, D0057, D0070, D0084, D0086, D0090, D0097, D0102, D0113, D0115, D0117, D0124"
+    },
+    {
+      "line_id": "L04",
+      "category_id": "C04",
+      "category_name": "Carton damage",
+      "recurring_deviations": 14,
+      "records": "D0023, D0025, D0055, D0066, D0071, D0088, D0091, D0099, D0101, D0105, D0106, D0107, D0118, D0119"
+    },
+    {
+      "line_id": "L03",
+      "category_id": "C02",
+      "category_name": "Seal defect",
+      "recurring_deviations": 13,
+      "records": "D0020, D0032, D0042, D0044, D0048, D0050, D0051, D0053, D0059, D0063, D0087, D0109, D0120"
+    },
+    {
+      "line_id": "L03",
+      "category_id": "C05",
+      "category_name": "Inspection failure",
+      "recurring_deviations": 9,
+      "records": "D0027, D0033, D0046, D0052, D0073, D0080, D0085, D0110, D0125"
+    },
+    {
+      "line_id": "L03",
+      "category_id": "C03",
+      "category_name": "Print quality",
+      "recurring_deviations": 7,
+      "records": "D0036, D0058, D0079, D0081, D0095, D0096, D0116"
+    },
+    {
+      "line_id": "L03",
+      "category_id": "C01",
+      "category_name": "Label alignment",
+      "recurring_deviations": 6,
+      "records": "D0064, D0068, D0077, D0089, D0094, D0103"
+    },
+    {
+      "line_id": "L01",
+      "category_id": "C04",
+      "category_name": "Carton damage",
+      "recurring_deviations": 4,
+      "records": "D0019, D0022, D0039, D0056"
+    },
+    {
+      "line_id": "L03",
+      "category_id": "C04",
+      "category_name": "Carton damage",
+      "recurring_deviations": 4,
+      "records": "D0030, D0034, D0078, D0112"
+    },
+    {
+      "line_id": "L01",
+      "category_id": "C01",
+      "category_name": "Label alignment",
+      "recurring_deviations": 3,
+      "records": "D0021, D0040, D0123"
+    },
+    {
+      "line_id": "L01",
+      "category_id": "C05",
+      "category_name": "Inspection failure",
+      "recurring_deviations": 3,
+      "records": "D0035, D0061, D0072"
+    },
+    {
+      "line_id": "L02",
+      "category_id": "C05",
+      "category_name": "Inspection failure",
+      "recurring_deviations": 3,
+      "records": "D0043, D0049, D0054"
+    },
+    {
+      "line_id": "L04",
+      "category_id": "C02",
+      "category_name": "Seal defect",
+      "recurring_deviations": 3,
+      "records": "D0007, D0028, D0045"
+    },
+    {
+      "line_id": "L02",
+      "category_id": "C03",
+      "category_name": "Print quality",
+      "recurring_deviations": 2,
+      "records": "D0038, D0093"
+    },
+    {
+      "line_id": "L02",
+      "category_id": "C04",
+      "category_name": "Carton damage",
+      "recurring_deviations": 2,
+      "records": "D0092, D0121"
+    },
+    {
+      "line_id": "L04",
+      "category_id": "C01",
+      "category_name": "Label alignment",
+      "recurring_deviations": 2,
+      "records": "D0037, D0075"
+    },
+    {
+      "line_id": "L01",
+      "category_id": "C03",
+      "category_name": "Print quality",
+      "recurring_deviations": 1,
+      "records": "D0111"
+    },
+    {
+      "line_id": "L04",
+      "category_id": "C03",
+      "category_name": "Print quality",
+      "recurring_deviations": 1,
+      "records": "D0047"
+    },
+    {
+      "line_id": "L04",
+      "category_id": "C05",
+      "category_name": "Inspection failure",
+      "recurring_deviations": 1,
+      "records": "D0098"
+    }
+  ],
+  "portfolio": {
+    "Completed": 11,
+    "Active": 10,
+    "Planned": 3
+  },
+  "priority": [
+    {
+      "project_id": "PR002",
+      "project_name": "Digitalisation initiative 02",
+      "status": "Active",
+      "planned_end": "2026-10-05",
+      "actual_end": null,
+      "owner_id": "O05",
+      "owner_name": "Engineer C",
+      "past_target": 1,
+      "late_milestones": 1,
+      "late_actions": 0,
+      "prerequisites": null
+    },
+    {
+      "project_id": "PR015",
+      "project_name": "Quality improvement initiative 15",
+      "status": "Active",
+      "planned_end": "2026-11-05",
+      "actual_end": null,
+      "owner_id": "O07",
+      "owner_name": "Project Lead B",
+      "past_target": 1,
+      "late_milestones": 2,
+      "late_actions": 0,
+      "prerequisites": "PR014"
+    },
+    {
+      "project_id": "PR021",
+      "project_name": "Equipment initiative 21",
+      "status": "Active",
+      "planned_end": "2026-11-09",
+      "actual_end": null,
+      "owner_id": "O01",
+      "owner_name": "Engineer A",
+      "past_target": 1,
+      "late_milestones": 2,
+      "late_actions": 1,
+      "prerequisites": null
+    },
+    {
+      "project_id": "PR010",
+      "project_name": "Digitalisation initiative 10",
+      "status": "Active",
+      "planned_end": "2026-11-28",
+      "actual_end": null,
+      "owner_id": "O01",
+      "owner_name": "Engineer A",
+      "past_target": 1,
+      "late_milestones": 3,
+      "late_actions": 0,
+      "prerequisites": "PR009"
+    },
+    {
+      "project_id": "PR007",
+      "project_name": "Quality improvement initiative 07",
+      "status": "Active",
+      "planned_end": "2026-12-15",
+      "actual_end": null,
+      "owner_id": "O02",
+      "owner_name": "Engineer B",
+      "past_target": 0,
+      "late_milestones": 1,
+      "late_actions": 1,
+      "prerequisites": null
+    },
+    {
+      "project_id": "PR023",
+      "project_name": "Quality improvement initiative 23",
+      "status": "Active",
+      "planned_end": "2026-12-29",
+      "actual_end": null,
+      "owner_id": "O04",
+      "owner_name": "Project Lead A",
+      "past_target": 0,
+      "late_milestones": 1,
+      "late_actions": 1,
+      "prerequisites": null
+    },
+    {
+      "project_id": "PR001",
+      "project_name": "Equipment initiative 01",
+      "status": "Active",
+      "planned_end": "2027-01-04",
+      "actual_end": null,
+      "owner_id": "O01",
+      "owner_name": "Engineer A",
+      "past_target": 0,
+      "late_milestones": 0,
+      "late_actions": 1,
+      "prerequisites": null
+    },
+    {
+      "project_id": "PR018",
+      "project_name": "Digitalisation initiative 18",
+      "status": "Active",
+      "planned_end": "2027-01-27",
+      "actual_end": null,
+      "owner_id": "O05",
+      "owner_name": "Engineer C",
+      "past_target": 0,
+      "late_milestones": 1,
+      "late_actions": 0,
+      "prerequisites": null
+    }
+  ],
+  "delivery": "11 completed, 10 active and 3 planned projects. 4 active projects are past target. 17 of 42 completed milestones were on time. 11 unfinished milestones are overdue.",
+  "late_milestones": [
+    {
+      "milestone_id": "M0151",
+      "project_id": "PR015",
+      "milestone_name": "Scope agreed",
+      "due_date": "2026-09-08",
+      "completion_date": null,
+      "owner_id": "O07",
+      "project_lead": "Project Lead B",
+      "timing": "Overdue"
+    },
+    {
+      "milestone_id": "M0101",
+      "project_id": "PR010",
+      "milestone_name": "Scope agreed",
+      "due_date": "2026-09-13",
+      "completion_date": null,
+      "owner_id": "O01",
+      "project_lead": "Engineer A",
+      "timing": "Overdue"
+    },
+    {
+      "milestone_id": "M0022",
+      "project_id": "PR002",
+      "milestone_name": "Review checkpoint",
+      "due_date": "2026-09-18",
+      "completion_date": null,
+      "owner_id": "O05",
+      "project_lead": "Engineer C",
+      "timing": "Overdue"
+    },
+    {
+      "milestone_id": "M0211",
+      "project_id": "PR021",
+      "milestone_name": "Scope agreed",
+      "due_date": "2026-09-23",
+      "completion_date": null,
+      "owner_id": "O01",
+      "project_lead": "Engineer A",
+      "timing": "Overdue"
+    },
+    {
+      "milestone_id": "M0212",
+      "project_id": "PR021",
+      "milestone_name": "Review checkpoint",
+      "due_date": "2026-10-17",
+      "completion_date": null,
+      "owner_id": "O01",
+      "project_lead": "Engineer A",
+      "timing": "Overdue"
+    },
+    {
+      "milestone_id": "M0102",
+      "project_id": "PR010",
+      "milestone_name": "Review checkpoint",
+      "due_date": "2026-10-21",
+      "completion_date": null,
+      "owner_id": "O01",
+      "project_lead": "Engineer A",
+      "timing": "Overdue"
+    },
+    {
+      "milestone_id": "M0153",
+      "project_id": "PR015",
+      "milestone_name": "Handover",
+      "due_date": "2026-11-05",
+      "completion_date": null,
+      "owner_id": "O07",
+      "project_lead": "Project Lead B",
+      "timing": "Overdue"
+    },
+    {
+      "milestone_id": "M0072",
+      "project_id": "PR007",
+      "milestone_name": "Review checkpoint",
+      "due_date": "2026-11-15",
+      "completion_date": null,
+      "owner_id": "O02",
+      "project_lead": "Engineer B",
+      "timing": "Overdue"
+    },
+    {
+      "milestone_id": "M0232",
+      "project_id": "PR023",
+      "milestone_name": "Review checkpoint",
+      "due_date": "2026-11-25",
+      "completion_date": null,
+      "owner_id": "O04",
+      "project_lead": "Project Lead A",
+      "timing": "Overdue"
+    },
+    {
+      "milestone_id": "M0103",
+      "project_id": "PR010",
+      "milestone_name": "Handover",
+      "due_date": "2026-11-28",
+      "completion_date": null,
+      "owner_id": "O01",
+      "project_lead": "Engineer A",
+      "timing": "Overdue"
+    },
+    {
+      "milestone_id": "M0181",
+      "project_id": "PR018",
+      "milestone_name": "Scope agreed",
+      "due_date": "2026-11-29",
+      "completion_date": null,
+      "owner_id": "O05",
+      "project_lead": "Engineer C",
+      "timing": "Overdue"
+    }
+  ],
+  "engineering": [
+    {
+      "action_id": "A00142",
+      "action_type": "Engineering",
+      "project_id": "PR021",
+      "deviation_id": null,
+      "owner_id": "O01",
+      "owner_name": "Engineer A",
+      "due_date": "2026-10-07",
+      "status": "Open",
+      "description": "Prepare design review for PR021.",
+      "completion_date": null,
+      "days_late": 54
+    },
+    {
+      "action_id": "A00145",
+      "action_type": "Engineering",
+      "project_id": "PR023",
+      "deviation_id": null,
+      "owner_id": "O04",
+      "owner_name": "Project Lead A",
+      "due_date": "2026-11-19",
+      "status": "Open",
+      "description": "Prepare handover evidence for PR023.",
+      "completion_date": null,
+      "days_late": 11
+    },
+    {
+      "action_id": "A00127",
+      "action_type": "Engineering",
+      "project_id": "PR001",
+      "deviation_id": null,
+      "owner_id": "O01",
+      "owner_name": "Engineer A",
+      "due_date": "2026-11-22",
+      "status": "Open",
+      "description": "Prepare handover evidence for PR001.",
+      "completion_date": null,
+      "days_late": 8
+    },
+    {
+      "action_id": "A00131",
+      "action_type": "Engineering",
+      "project_id": "PR007",
+      "deviation_id": null,
+      "owner_id": "O02",
+      "owner_name": "Engineer B",
+      "due_date": "2026-11-26",
+      "status": "Open",
+      "description": "Prepare handover evidence for PR007.",
+      "completion_date": null,
+      "days_late": 4
+    },
+    {
+      "action_id": "A00140",
+      "action_type": "Engineering",
+      "project_id": "PR020",
+      "deviation_id": null,
+      "owner_id": "O02",
+      "owner_name": "Engineer B",
+      "due_date": "2026-11-30",
+      "status": "Open",
+      "description": "Prepare design review for PR020.",
+      "completion_date": null,
+      "days_late": 0
+    },
+    {
+      "action_id": "A00138",
+      "action_type": "Engineering",
+      "project_id": "PR018",
+      "deviation_id": null,
+      "owner_id": "O05",
+      "owner_name": "Engineer C",
+      "due_date": "2026-12-07",
+      "status": "Open",
+      "description": "Prepare design review for PR018.",
+      "completion_date": null,
+      "days_late": 0
+    },
+    {
+      "action_id": "A00139",
+      "action_type": "Engineering",
+      "project_id": "PR018",
+      "deviation_id": null,
+      "owner_id": "O05",
+      "owner_name": "Engineer C",
+      "due_date": "2026-12-27",
+      "status": "Open",
+      "description": "Prepare handover evidence for PR018.",
+      "completion_date": null,
+      "days_late": 0
+    },
+    {
+      "action_id": "A00134",
+      "action_type": "Engineering",
+      "project_id": "PR012",
+      "deviation_id": null,
+      "owner_id": "O07",
+      "owner_name": "Project Lead B",
+      "due_date": "2026-12-30",
+      "status": "Open",
+      "description": "Prepare design review for PR012.",
+      "completion_date": null,
+      "days_late": 0
+    },
+    {
+      "action_id": "A00135",
+      "action_type": "Engineering",
+      "project_id": "PR012",
+      "deviation_id": null,
+      "owner_id": "O07",
+      "owner_name": "Project Lead B",
+      "due_date": "2027-01-19",
+      "status": "Open",
+      "description": "Prepare handover evidence for PR012.",
+      "completion_date": null,
+      "days_late": 0
+    }
+  ],
+  "late_corrective": [
+    {
+      "action_id": "A00002",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0002",
+      "owner_id": "O02",
+      "owner_name": "Engineer B",
+      "due_date": "2026-02-16",
+      "status": "Open",
+      "description": "Review evidence and document proposed follow-up for D0002.",
+      "completion_date": null,
+      "days_late": 287
+    },
+    {
+      "action_id": "A00015",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0015",
+      "owner_id": "O06",
+      "owner_name": "Quality Specialist B",
+      "due_date": "2026-03-19",
+      "status": "Open",
+      "description": "Review evidence and document proposed follow-up for D0015.",
+      "completion_date": null,
+      "days_late": 256
+    },
+    {
+      "action_id": "A00017",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0017",
+      "owner_id": "O05",
+      "owner_name": "Engineer C",
+      "due_date": "2026-03-20",
+      "status": "Open",
+      "description": "Review evidence and document proposed follow-up for D0017.",
+      "completion_date": null,
+      "days_late": 255
+    },
+    {
+      "action_id": "A00021",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0021",
+      "owner_id": "O06",
+      "owner_name": "Quality Specialist B",
+      "due_date": "2026-03-26",
+      "status": "In progress",
+      "description": "Review evidence and document proposed follow-up for D0021.",
+      "completion_date": null,
+      "days_late": 249
+    },
+    {
+      "action_id": "A00026",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0026",
+      "owner_id": "O06",
+      "owner_name": "Quality Specialist B",
+      "due_date": "2026-04-02",
+      "status": "In progress",
+      "description": "Review evidence and document proposed follow-up for D0026.",
+      "completion_date": null,
+      "days_late": 242
+    },
+    {
+      "action_id": "A00024",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0024",
+      "owner_id": "O05",
+      "owner_name": "Engineer C",
+      "due_date": "2026-04-08",
+      "status": "Open",
+      "description": "Review evidence and document proposed follow-up for D0024.",
+      "completion_date": null,
+      "days_late": 236
+    },
+    {
+      "action_id": "A00047",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0047",
+      "owner_id": "O03",
+      "owner_name": "Quality Specialist A",
+      "due_date": "2026-05-28",
+      "status": "In progress",
+      "description": "Review evidence and document proposed follow-up for D0047.",
+      "completion_date": null,
+      "days_late": 186
+    },
+    {
+      "action_id": "A00049",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0049",
+      "owner_id": "O03",
+      "owner_name": "Quality Specialist A",
+      "due_date": "2026-06-02",
+      "status": "Open",
+      "description": "Review evidence and document proposed follow-up for D0049.",
+      "completion_date": null,
+      "days_late": 181
+    },
+    {
+      "action_id": "A00051",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0051",
+      "owner_id": "O05",
+      "owner_name": "Engineer C",
+      "due_date": "2026-06-03",
+      "status": "In progress",
+      "description": "Review evidence and document proposed follow-up for D0051.",
+      "completion_date": null,
+      "days_late": 180
+    },
+    {
+      "action_id": "A00058",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0058",
+      "owner_id": "O02",
+      "owner_name": "Engineer B",
+      "due_date": "2026-06-29",
+      "status": "In progress",
+      "description": "Review evidence and document proposed follow-up for D0058.",
+      "completion_date": null,
+      "days_late": 154
+    },
+    {
+      "action_id": "A00067",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0067",
+      "owner_id": "O03",
+      "owner_name": "Quality Specialist A",
+      "due_date": "2026-07-27",
+      "status": "Open",
+      "description": "Review evidence and document proposed follow-up for D0067.",
+      "completion_date": null,
+      "days_late": 126
+    },
+    {
+      "action_id": "A00064",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0064",
+      "owner_id": "O06",
+      "owner_name": "Quality Specialist B",
+      "due_date": "2026-07-28",
+      "status": "In progress",
+      "description": "Review evidence and document proposed follow-up for D0064.",
+      "completion_date": null,
+      "days_late": 125
+    },
+    {
+      "action_id": "A00068",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0068",
+      "owner_id": "O05",
+      "owner_name": "Engineer C",
+      "due_date": "2026-07-28",
+      "status": "In progress",
+      "description": "Review evidence and document proposed follow-up for D0068.",
+      "completion_date": null,
+      "days_late": 125
+    },
+    {
+      "action_id": "A00069",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0069",
+      "owner_id": "O02",
+      "owner_name": "Engineer B",
+      "due_date": "2026-07-29",
+      "status": "In progress",
+      "description": "Review evidence and document proposed follow-up for D0069.",
+      "completion_date": null,
+      "days_late": 124
+    },
+    {
+      "action_id": "A00072",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0072",
+      "owner_id": "O06",
+      "owner_name": "Quality Specialist B",
+      "due_date": "2026-08-13",
+      "status": "In progress",
+      "description": "Review evidence and document proposed follow-up for D0072.",
+      "completion_date": null,
+      "days_late": 109
+    },
+    {
+      "action_id": "A00078",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0078",
+      "owner_id": "O03",
+      "owner_name": "Quality Specialist A",
+      "due_date": "2026-08-26",
+      "status": "Open",
+      "description": "Review evidence and document proposed follow-up for D0078.",
+      "completion_date": null,
+      "days_late": 96
+    },
+    {
+      "action_id": "A00077",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0077",
+      "owner_id": "O05",
+      "owner_name": "Engineer C",
+      "due_date": "2026-08-31",
+      "status": "In progress",
+      "description": "Review evidence and document proposed follow-up for D0077.",
+      "completion_date": null,
+      "days_late": 91
+    },
+    {
+      "action_id": "A00082",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0082",
+      "owner_id": "O02",
+      "owner_name": "Engineer B",
+      "due_date": "2026-09-09",
+      "status": "In progress",
+      "description": "Review evidence and document proposed follow-up for D0082.",
+      "completion_date": null,
+      "days_late": 82
+    },
+    {
+      "action_id": "A00087",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0087",
+      "owner_id": "O02",
+      "owner_name": "Engineer B",
+      "due_date": "2026-09-11",
+      "status": "Open",
+      "description": "Review evidence and document proposed follow-up for D0087.",
+      "completion_date": null,
+      "days_late": 80
+    },
+    {
+      "action_id": "A00088",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0088",
+      "owner_id": "O02",
+      "owner_name": "Engineer B",
+      "due_date": "2026-09-18",
+      "status": "In progress",
+      "description": "Review evidence and document proposed follow-up for D0088.",
+      "completion_date": null,
+      "days_late": 73
+    },
+    {
+      "action_id": "A00110",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0110",
+      "owner_id": "O02",
+      "owner_name": "Engineer B",
+      "due_date": "2026-11-12",
+      "status": "Open",
+      "description": "Review evidence and document proposed follow-up for D0110.",
+      "completion_date": null,
+      "days_late": 18
+    },
+    {
+      "action_id": "A00117",
+      "action_type": "Corrective",
+      "project_id": null,
+      "deviation_id": "D0117",
+      "owner_id": "O02",
+      "owner_name": "Engineer B",
+      "due_date": "2026-11-26",
+      "status": "In progress",
+      "description": "Review evidence and document proposed follow-up for D0117.",
+      "completion_date": null,
+      "days_late": 4
+    }
+  ],
+  "open_corrective": 29,
+  "late_engineering": 4,
+  "review": [
+    "Ask the L04 lead to compare batch mix and unplanned downtime across the two weeks. The rate change alone does not establish a cause.",
+    "Review L02 / Seal defect with an investigator. Check whether the 15 repeat flags describe related events.",
+    "Confirm a revised evidence date with Project Lead B for M0151, the earliest missed milestone.",
+    "Request a documented update on A00002 from Engineer B. Keep closure decisions with the responsible reviewer."
+  ],
+  "kpis": {
+    "produced_units": 12727929,
+    "defective_units": 206030,
+    "rejected_units": 236669,
+    "packaging_defect_rate": 0.01618723674527097,
+    "rejection_rate": 0.01859446261838827,
+    "accepted_production_volume": 12491260,
+    "downtime_duration": 91281,
+    "planned_downtime": 47662,
+    "unplanned_downtime": 43619,
+    "recurring_quality_issues": 93,
+    "active_engineering_projects": 10,
+    "project_completion_rate": 0.4583333333333333,
+    "on_time_project_completion": 0.18181818181818182,
+    "on_time_milestone_completion": 0.40476190476190477,
+    "open_deviations": 21,
+    "overdue_deviations": 15,
+    "outstanding_engineering_actions": 38,
+    "overdue_actions": 26,
+    "average_issue_resolution_time": 16.048076923076923,
+    "corrective_action_completion_rate": 0.768
+  },
+  "scorecard": [
+    {
+      "indicator": "Produced units",
+      "value": "12,727,929 units",
+      "key": "produced_units"
+    },
+    {
+      "indicator": "Defective units",
+      "value": "206,030 units",
+      "key": "defective_units"
+    },
+    {
+      "indicator": "Rejected units",
+      "value": "236,669 units",
+      "key": "rejected_units"
+    },
+    {
+      "indicator": "Packaging defect rate",
+      "value": "1.62%",
+      "key": "packaging_defect_rate"
+    },
+    {
+      "indicator": "Rejection rate",
+      "value": "1.86%",
+      "key": "rejection_rate"
+    },
+    {
+      "indicator": "Accepted production volume",
+      "value": "12,491,260 units",
+      "key": "accepted_production_volume"
+    },
+    {
+      "indicator": "Downtime duration",
+      "value": "91,281 minutes",
+      "key": "downtime_duration"
+    },
+    {
+      "indicator": "Planned downtime",
+      "value": "47,662 minutes",
+      "key": "planned_downtime"
+    },
+    {
+      "indicator": "Unplanned downtime",
+      "value": "43,619 minutes",
+      "key": "unplanned_downtime"
+    },
+    {
+      "indicator": "Recurring quality issues",
+      "value": "93 deviations",
+      "key": "recurring_quality_issues"
+    },
+    {
+      "indicator": "Active engineering projects",
+      "value": "10 projects",
+      "key": "active_engineering_projects"
+    },
+    {
+      "indicator": "Project completion rate",
+      "value": "45.83%",
+      "key": "project_completion_rate"
+    },
+    {
+      "indicator": "On time project completion",
+      "value": "18.18%",
+      "key": "on_time_project_completion"
+    },
+    {
+      "indicator": "On time milestone completion",
+      "value": "40.48%",
+      "key": "on_time_milestone_completion"
+    },
+    {
+      "indicator": "Open deviations",
+      "value": "21 deviations",
+      "key": "open_deviations"
+    },
+    {
+      "indicator": "Overdue deviations",
+      "value": "15 deviations",
+      "key": "overdue_deviations"
+    },
+    {
+      "indicator": "All outstanding actions",
+      "value": "38 actions",
+      "key": "outstanding_engineering_actions"
+    },
+    {
+      "indicator": "Overdue actions",
+      "value": "26 actions",
+      "key": "overdue_actions"
+    },
+    {
+      "indicator": "Average issue resolution time",
+      "value": "16.05 days",
+      "key": "average_issue_resolution_time"
+    },
+    {
+      "indicator": "Corrective action completion rate",
+      "value": "76.80%",
+      "key": "corrective_action_completion_rate"
+    }
+  ],
+  "accepted": 11820,
+  "quarantined": 8,
+  "sources": [
+    "data/database/engineering.sqlite · batches and defects at batch grain",
+    "deviations, defect_categories and batches · original repeat flags",
+    "projects, milestones, actions, dependencies and owners · as-of register",
+    "sql/kpis.sql · reports/kpi_validation.json · data/exports/kpi_snapshot.csv",
+    "reports/data_quality_summary.json · accepted rows only"
+  ]
+}

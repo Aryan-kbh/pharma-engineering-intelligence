@@ -1,0 +1,394 @@
+[
+  {
+    "question_id": "Q1",
+    "question": "Which packaging line had the highest defect rate last month?",
+    "criterion": "Previous calendar month relative to snapshot; ties resolved by line ID.",
+    "sql": "-- Examples for Phase 3. Run each SELECT independently in read-only mode.\n-- Q1: last calendar month relative to fixed snapshot.\nSELECT line_id,SUM(defective_units) AS defective_units,SUM(produced_units) AS produced_units,\n 1.0*SUM(defective_units)/NULLIF(SUM(produced_units),0) AS defect_rate\nFROM batch_quality,snapshot\nWHERE production_date>=date(as_of_date,'start of month','-1 month') AND production_date<date(as_of_date,'start of month')\nGROUP BY line_id ORDER BY defect_rate DESC,line_id LIMIT 1",
+    "expected_rows": [
+      {
+        "line_id": "L02",
+        "defective_units": 4797,
+        "produced_units": 291064,
+        "defect_rate": 0.016480911414671687
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "question_id": "Q2",
+    "question": "Which actions are overdue?",
+    "criterion": "Both corrective and engineering types; open strictly before snapshot date.",
+    "sql": "-- Q2: open actions strictly past their deadline\nSELECT action_id,owner_id,due_date,action_type,project_id,deviation_id\nFROM actions,snapshot WHERE completion_date IS NULL AND due_date<as_of_date ORDER BY due_date,action_id",
+    "expected_rows": [
+      {
+        "action_id": "A00002",
+        "owner_id": "O02",
+        "due_date": "2026-02-16",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0002"
+      },
+      {
+        "action_id": "A00015",
+        "owner_id": "O06",
+        "due_date": "2026-03-19",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0015"
+      },
+      {
+        "action_id": "A00017",
+        "owner_id": "O05",
+        "due_date": "2026-03-20",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0017"
+      },
+      {
+        "action_id": "A00021",
+        "owner_id": "O06",
+        "due_date": "2026-03-26",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0021"
+      },
+      {
+        "action_id": "A00026",
+        "owner_id": "O06",
+        "due_date": "2026-04-02",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0026"
+      },
+      {
+        "action_id": "A00024",
+        "owner_id": "O05",
+        "due_date": "2026-04-08",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0024"
+      },
+      {
+        "action_id": "A00047",
+        "owner_id": "O03",
+        "due_date": "2026-05-28",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0047"
+      },
+      {
+        "action_id": "A00049",
+        "owner_id": "O03",
+        "due_date": "2026-06-02",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0049"
+      },
+      {
+        "action_id": "A00051",
+        "owner_id": "O05",
+        "due_date": "2026-06-03",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0051"
+      },
+      {
+        "action_id": "A00058",
+        "owner_id": "O02",
+        "due_date": "2026-06-29",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0058"
+      },
+      {
+        "action_id": "A00067",
+        "owner_id": "O03",
+        "due_date": "2026-07-27",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0067"
+      },
+      {
+        "action_id": "A00064",
+        "owner_id": "O06",
+        "due_date": "2026-07-28",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0064"
+      },
+      {
+        "action_id": "A00068",
+        "owner_id": "O05",
+        "due_date": "2026-07-28",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0068"
+      },
+      {
+        "action_id": "A00069",
+        "owner_id": "O02",
+        "due_date": "2026-07-29",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0069"
+      },
+      {
+        "action_id": "A00072",
+        "owner_id": "O06",
+        "due_date": "2026-08-13",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0072"
+      },
+      {
+        "action_id": "A00078",
+        "owner_id": "O03",
+        "due_date": "2026-08-26",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0078"
+      },
+      {
+        "action_id": "A00077",
+        "owner_id": "O05",
+        "due_date": "2026-08-31",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0077"
+      },
+      {
+        "action_id": "A00082",
+        "owner_id": "O02",
+        "due_date": "2026-09-09",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0082"
+      },
+      {
+        "action_id": "A00087",
+        "owner_id": "O02",
+        "due_date": "2026-09-11",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0087"
+      },
+      {
+        "action_id": "A00088",
+        "owner_id": "O02",
+        "due_date": "2026-09-18",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0088"
+      },
+      {
+        "action_id": "A00142",
+        "owner_id": "O01",
+        "due_date": "2026-10-07",
+        "action_type": "Engineering",
+        "project_id": "PR021",
+        "deviation_id": null
+      },
+      {
+        "action_id": "A00110",
+        "owner_id": "O02",
+        "due_date": "2026-11-12",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0110"
+      },
+      {
+        "action_id": "A00145",
+        "owner_id": "O04",
+        "due_date": "2026-11-19",
+        "action_type": "Engineering",
+        "project_id": "PR023",
+        "deviation_id": null
+      },
+      {
+        "action_id": "A00127",
+        "owner_id": "O01",
+        "due_date": "2026-11-22",
+        "action_type": "Engineering",
+        "project_id": "PR001",
+        "deviation_id": null
+      },
+      {
+        "action_id": "A00117",
+        "owner_id": "O02",
+        "due_date": "2026-11-26",
+        "action_type": "Corrective",
+        "project_id": null,
+        "deviation_id": "D0117"
+      },
+      {
+        "action_id": "A00131",
+        "owner_id": "O02",
+        "due_date": "2026-11-26",
+        "action_type": "Engineering",
+        "project_id": "PR007",
+        "deviation_id": null
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "question_id": "Q3",
+    "question": "How many milestones were completed on time?",
+    "criterion": "Count completed on or before due date.",
+    "sql": "-- Q3: on-time completed milestones\nSELECT COUNT(*) AS on_time_completed FROM milestones WHERE completion_date<=due_date",
+    "expected_rows": [
+      {
+        "on_time_completed": 17
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "question_id": "Q4",
+    "question": "Which quality issues are recurring?",
+    "criterion": "Flagged deviations grouped by line and category.",
+    "sql": "-- Q4: recurring deviations grouped by associated line and category\nSELECT line_id,category_id,COUNT(*) AS recurring_deviations FROM deviations JOIN batches USING(batch_id)\nWHERE repeat_issue=1 GROUP BY line_id,category_id ORDER BY recurring_deviations DESC,line_id,category_id",
+    "expected_rows": [
+      {
+        "line_id": "L02",
+        "category_id": "C02",
+        "recurring_deviations": 15
+      },
+      {
+        "line_id": "L04",
+        "category_id": "C04",
+        "recurring_deviations": 14
+      },
+      {
+        "line_id": "L03",
+        "category_id": "C02",
+        "recurring_deviations": 13
+      },
+      {
+        "line_id": "L03",
+        "category_id": "C05",
+        "recurring_deviations": 9
+      },
+      {
+        "line_id": "L03",
+        "category_id": "C03",
+        "recurring_deviations": 7
+      },
+      {
+        "line_id": "L03",
+        "category_id": "C01",
+        "recurring_deviations": 6
+      },
+      {
+        "line_id": "L01",
+        "category_id": "C04",
+        "recurring_deviations": 4
+      },
+      {
+        "line_id": "L03",
+        "category_id": "C04",
+        "recurring_deviations": 4
+      },
+      {
+        "line_id": "L01",
+        "category_id": "C01",
+        "recurring_deviations": 3
+      },
+      {
+        "line_id": "L01",
+        "category_id": "C05",
+        "recurring_deviations": 3
+      },
+      {
+        "line_id": "L02",
+        "category_id": "C05",
+        "recurring_deviations": 3
+      },
+      {
+        "line_id": "L04",
+        "category_id": "C02",
+        "recurring_deviations": 3
+      },
+      {
+        "line_id": "L02",
+        "category_id": "C03",
+        "recurring_deviations": 2
+      },
+      {
+        "line_id": "L02",
+        "category_id": "C04",
+        "recurring_deviations": 2
+      },
+      {
+        "line_id": "L04",
+        "category_id": "C01",
+        "recurring_deviations": 2
+      },
+      {
+        "line_id": "L01",
+        "category_id": "C03",
+        "recurring_deviations": 1
+      },
+      {
+        "line_id": "L04",
+        "category_id": "C03",
+        "recurring_deviations": 1
+      },
+      {
+        "line_id": "L04",
+        "category_id": "C05",
+        "recurring_deviations": 1
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "question_id": "Q5",
+    "question": "Which projects require immediate follow-up?",
+    "criterion": "Active projects with overdue project end, milestone or engineering action; illustrative rule, not prioritisation approval.",
+    "sql": "-- Q5: active projects that are past planned end or have an overdue milestone/action\nSELECT p.project_id,p.project_name,p.planned_end FROM projects p,snapshot s\nWHERE p.status='Active' AND (p.planned_end<s.as_of_date OR EXISTS(\n SELECT 1 FROM milestones m WHERE m.project_id=p.project_id AND m.completion_date IS NULL AND m.due_date<s.as_of_date\n) OR EXISTS(SELECT 1 FROM actions a WHERE a.project_id=p.project_id AND a.completion_date IS NULL AND a.due_date<s.as_of_date))\nORDER BY p.planned_end,p.project_id",
+    "expected_rows": [
+      {
+        "project_id": "PR002",
+        "project_name": "Digitalisation initiative 02",
+        "planned_end": "2026-10-05"
+      },
+      {
+        "project_id": "PR015",
+        "project_name": "Quality improvement initiative 15",
+        "planned_end": "2026-11-05"
+      },
+      {
+        "project_id": "PR021",
+        "project_name": "Equipment initiative 21",
+        "planned_end": "2026-11-09"
+      },
+      {
+        "project_id": "PR010",
+        "project_name": "Digitalisation initiative 10",
+        "planned_end": "2026-11-28"
+      },
+      {
+        "project_id": "PR007",
+        "project_name": "Quality improvement initiative 07",
+        "planned_end": "2026-12-15"
+      },
+      {
+        "project_id": "PR023",
+        "project_name": "Quality improvement initiative 23",
+        "planned_end": "2026-12-29"
+      },
+      {
+        "project_id": "PR001",
+        "project_name": "Equipment initiative 01",
+        "planned_end": "2027-01-04"
+      },
+      {
+        "project_id": "PR018",
+        "project_name": "Digitalisation initiative 18",
+        "planned_end": "2027-01-27"
+      }
+    ],
+    "synthetic": true
+  }
+]
